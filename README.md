@@ -20,6 +20,23 @@ The portfolio is organized into these sections:
 
 ---
 
+## Repo layout
+
+```
+index.html        the portfolio (single file: HTML, CSS, JS)
+404.html          not-found page
+assets/
+  img/            profile photo, link-preview image
+  data/           JSON the portfolio loads on demand
+projects/         one folder per side project, each a standalone static page
+robots.txt        crawler rules
+sitemap.xml       page list for search engines
+```
+
+GitHub Pages serves the repo root as-is, so `index.html`, `404.html`, `robots.txt` and `sitemap.xml` stay at the top level.
+
+---
+
 ## Personal Projects
 
 ### Doc & Experimental Film Tracker
