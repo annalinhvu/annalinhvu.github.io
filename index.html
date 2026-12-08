@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anna Vu | Principal Data Engineer · Snowflake · AWS · Python</title>
+<title>Anna Vu | Principal Data Engineer moving into AI Engineering</title>
+<script>try{var t=localStorage.getItem('portfolio-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <meta name="description" content="Principal Data Engineer in NYC, moving into AI engineering. 5+ years building production pipelines, data models, and analytics infrastructure for enterprise marketing clients managing $2B+ in annual ad spend. Snowflake · AWS · Python · Matillion.">
-<meta property="og:title" content="Anna Vu | Principal Data Engineer">
+<meta property="og:title" content="Anna Vu | Principal Data Engineer moving into AI Engineering">
 <meta property="og:description" content="Principal Data Engineer in NYC, moving into AI engineering. Building scalable pipelines, data models, and BI infrastructure for enterprise clients managing billions in marketing spend.">
 <meta property="og:url" content="https://annalinhvu.github.io">
 <meta property="og:type" content="website">
@@ -15,7 +16,7 @@
 <meta property="og:image:alt" content="Anna Vu, Principal Data Engineer. Data pipelines, warehouse models, and BI for marketing data.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://annalinhvu.github.io/assets/img/og-image.png">
-<meta name="twitter:title" content="Anna Vu | Principal Data Engineer">
+<meta name="twitter:title" content="Anna Vu | Principal Data Engineer moving into AI Engineering">
 <meta name="twitter:description" content="Principal Data Engineer in NYC, moving into AI engineering. Snowflake · Python · AWS · DEPT® Agency.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 66'><line x1='26' y1='15' x2='26' y2='6' stroke='%23e8732a' stroke-width='2.5' stroke-linecap='round'/><circle cx='26' cy='4' r='3.5' fill='%23f5a623'/><rect x='5' y='15' width='42' height='38' rx='13' fill='%23e8732a'/><rect x='10' y='21' width='32' height='24' rx='8' fill='%231c2028'/><circle cx='21' cy='31' r='2.5' fill='%23ddd'/><circle cx='33' cy='31' r='2.5' fill='%23ddd'/><path d='M19 38 Q26 43 33 38' stroke='%23c85e20' stroke-width='2' stroke-linecap='round' fill='none'/><rect x='12' y='50' width='11' height='12' rx='5' fill='%23c85e20'/><rect x='29' y='50' width='11' height='12' rx='5' fill='%23c85e20'/></svg>">
 <style>
@@ -2068,11 +2069,14 @@ document.querySelectorAll('.top-tab').forEach(function(tab) {
 });
 
 /* ── Theme toggle ── */
+// The saved theme is applied in <head> before paint; this syncs the button glyph to it.
+document.querySelector('.theme-btn').textContent = document.documentElement.getAttribute('data-theme') === 'light' ? '☾' : '☀︎';
 function toggleTheme() {
   var html = document.documentElement;
   var next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   html.setAttribute('data-theme', next);
   document.querySelector('.theme-btn').textContent = next === 'dark' ? '☀︎' : '☾';
+  try { localStorage.setItem('portfolio-theme', next); } catch (e) {}
   if (typeof window.petReact === 'function') {
     var msg = next === 'light'
       ? "Light mode? Bold choice. 🌞"
