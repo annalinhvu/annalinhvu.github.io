@@ -30,6 +30,22 @@
       {
         "name": "Nara",
         "notes": "Wild deer bow for rice crackers in the park before you've even reached Tōdai-ji's giant bronze Buddha. An easy day trip from Kyoto that feels like its own separate world."
+      },
+      {
+        "name": "Hiroshima",
+        "notes": "The Peace Memorial Park is quiet and hard to forget, and Hiroshima-style okonomiyaki layers noodles into the pancake. Miyajima's floating torii is a short ferry away."
+      },
+      {
+        "name": "Kanazawa",
+        "notes": "Kenroku-en garden, a preserved geisha district, and gold leaf on everything including the ice cream. Kyoto's atmosphere with a fraction of the crowds."
+      },
+      {
+        "name": "Sapporo",
+        "notes": "Miso ramen, Sapporo beer at the source, and a snow festival in February with ice sculptures the size of buildings."
+      },
+      {
+        "name": "Fukuoka",
+        "notes": "Open-air yatai stalls along the river serving tonkotsu ramen late into the night. Compact, relaxed, and close to the beach."
       }
     ],
     "food": [
@@ -129,6 +145,22 @@
       {
         "name": "Venice",
         "notes": "No cars, no roads, just canals and bridges and the strange quiet of a city built on water. Get lost in Cannaregio at dawn, before the day-trip crowds arrive."
+      },
+      {
+        "name": "Milan",
+        "notes": "The Duomo's rooftop, Da Vinci's Last Supper by reservation, and aperitivo hour that turns into dinner without anyone deciding it should."
+      },
+      {
+        "name": "Cinque Terre",
+        "notes": "Five pastel villages clinging to cliffs above the Ligurian Sea, linked by hiking trails and a train that pops out of tunnels between them."
+      },
+      {
+        "name": "Amalfi Coast",
+        "notes": "Positano's stacked houses, lemon groves, and a coastal road with a bend every few seconds. Limoncello tastes better here for a reason."
+      },
+      {
+        "name": "Lake Como",
+        "notes": "Villas and gardens on a deep blue lake framed by mountains. Take the ferry between Bellagio, Varenna, and Menaggio."
       }
     ],
     "food": [
@@ -224,6 +256,18 @@
       {
         "name": "Sun Moon Lake",
         "notes": "A cable car ride over tea plantations drops you at a lake so still it earns its name twice over. Rent a bike and circle the whole thing in an afternoon."
+      },
+      {
+        "name": "Kaohsiung",
+        "notes": "A port city remade with art: the Pier-2 warehouses, Lotus Pond's dragon and tiger pagodas, and night markets with more space to breathe than Taipei's."
+      },
+      {
+        "name": "Taichung",
+        "notes": "Rainbow Village, the Fengjia night market, and the teahouse that claims to have invented bubble tea. Laid-back, sunny, and underrated."
+      },
+      {
+        "name": "Hualien",
+        "notes": "The gateway to Taroko, with a long Pacific coastline and the best mochi in the country."
       }
     ],
     "food": [
@@ -319,6 +363,18 @@
       {
         "name": "Ring of Kerry",
         "notes": "A single coastal road that keeps outdoing itself: cliffs, sheep, stone forts, then more cliffs. Best done slow, with the windows down and no fixed itinerary."
+      },
+      {
+        "name": "Cork",
+        "notes": "The English Market, a proud food scene, and Blarney Castle just outside town. Locals will tell you it is the real capital."
+      },
+      {
+        "name": "Cliffs of Moher",
+        "notes": "Seven hundred feet of sheer cliff dropping into the Atlantic. Walk the coastal path away from the visitor center for the best views."
+      },
+      {
+        "name": "Belfast",
+        "notes": "Black taxi tours of the murals, the Titanic museum, and the Causeway Coast's basalt columns a short drive north."
       }
     ],
     "food": [
@@ -410,6 +466,22 @@
       {
         "name": "Mykonos",
         "notes": "Whitewashed alleys built to confuse pirates now just confuse tourists, in the best way. Little Venice at sunset, then a taverna table that doesn't empty out until 2am."
+      },
+      {
+        "name": "Meteora",
+        "notes": "Monasteries balanced on top of giant rock pillars. Getting up there used to mean a rope and a net; now there are stairs."
+      },
+      {
+        "name": "Naxos",
+        "notes": "The largest of the Cyclades, with real villages, marble ruins, long sandy beaches, and some of the best cheese in Greece."
+      },
+      {
+        "name": "Corfu",
+        "notes": "Venetian old town, green hills, and turquoise coves on the Ionian side. Different light, different food, different Greece."
+      },
+      {
+        "name": "Nafplio",
+        "notes": "The first capital of modern Greece: a waterfront of bougainvillea, a fortress up 999 steps, and easy day trips to Mycenae and Epidaurus."
       }
     ],
     "food": [
@@ -509,6 +581,22 @@
       {
         "name": "Provence",
         "notes": "Lavender fields in July that turn the whole region purple and impossibly fragrant. Hilltop villages like Gordes and Roussillon look edited, but they're just built that way."
+      },
+      {
+        "name": "Strasbourg",
+        "notes": "Half-timbered houses along the canals of Petite France, a pink sandstone cathedral, and the best Christmas market in Europe."
+      },
+      {
+        "name": "Mont-Saint-Michel",
+        "notes": "An abbey on a tidal island that turns into a fortress at high tide. Stay overnight to see it after the day crowds leave."
+      },
+      {
+        "name": "Annecy",
+        "notes": "Canals, flower boxes, and a lake so clear it looks retouched, with the Alps rising right behind it."
+      },
+      {
+        "name": "Loire Valley",
+        "notes": "Château after château, from Chambord's double staircase to Chenonceau spanning the river. Best done by bike between vineyards."
       }
     ],
     "food": [
@@ -612,6 +700,34 @@
       {
         "name": "Ha Long Bay",
         "notes": "Thousands of limestone karsts rising straight out of emerald water, best seen from an overnight boat with the engine cut and nothing but the sound of it."
+      },
+      {
+        "name": "Đà Lạt",
+        "notes": "The pine-covered highland city of eternal spring, where it is cool enough for a jacket. Flower farms, French villas, misty lakes, artichoke tea, and a night market grilling bánh tráng nướng."
+      },
+      {
+        "name": "Huế",
+        "notes": "The old imperial capital on the Perfume River: the Citadel, royal tombs in the hills, and bún bò Huế eaten at the source."
+      },
+      {
+        "name": "Sa Pa",
+        "notes": "Terraced rice fields stacked down the valleys under Fansipan, and treks through Hmong and Dao villages. Go in September when the terraces turn gold."
+      },
+      {
+        "name": "Ninh Bình",
+        "notes": "Ha Long Bay on land: rowboats glide through limestone caves at Tràng An and Tam Cốc, past rice paddies and temples."
+      },
+      {
+        "name": "Nha Trang",
+        "notes": "A long sunny beach, island-hopping boats, mud baths, and seafood grilled at plastic tables by the water."
+      },
+      {
+        "name": "Mũi Né",
+        "notes": "Red and white sand dunes rolling right up to the sea, a fishing village of round basket boats, and kitesurfers all afternoon."
+      },
+      {
+        "name": "Cần Thơ",
+        "notes": "The heart of the Mekong Delta. Wake up early for the Cái Răng floating market, where boats hang their produce from a pole so you know what they sell."
       }
     ],
     "food": [
@@ -707,6 +823,18 @@
       {
         "name": "Essaouira",
         "notes": "A windswept fishing port with blue boats, Portuguese ramparts, and none of Marrakech's hustle. Grilled sardines on the harbor front and gulls circling for scraps."
+      },
+      {
+        "name": "Casablanca",
+        "notes": "The Hassan II Mosque, half built over the Atlantic, and an Art Deco downtown that is easy to miss on the way somewhere else."
+      },
+      {
+        "name": "Rabat",
+        "notes": "The calm capital: the blue and white Kasbah of the Udayas, a tidy medina, and a long beach for the evening walk."
+      },
+      {
+        "name": "Aït Benhaddou",
+        "notes": "A fortified clay village on the old caravan route that has stood in for half the ancient worlds in film. Best at sunset from the top."
       }
     ],
     "food": [
@@ -802,6 +930,22 @@
       {
         "name": "Sintra",
         "notes": "Fairy-tale palaces in every color stacked on a fog-covered hillside, an hour from Lisbon by train. Pena Palace looks fake until you're standing in front of it."
+      },
+      {
+        "name": "Madeira",
+        "notes": "An Atlantic island of cliffs, levada trails along old irrigation channels, and the fortified wine that shares its name."
+      },
+      {
+        "name": "Coimbra",
+        "notes": "One of Europe's oldest universities, a baroque library that looks too beautiful to read in, and fado sung by students in black capes."
+      },
+      {
+        "name": "Douro Valley",
+        "notes": "Terraced vineyards along a winding river, port tasting at the quintas, and a train ride that hugs the water."
+      },
+      {
+        "name": "Azores",
+        "notes": "Volcanic islands in the mid-Atlantic with crater lakes, hot springs, and whales passing close to shore."
       }
     ],
     "food": [
@@ -897,6 +1041,18 @@
       {
         "name": "Iguazu Falls",
         "notes": "Bigger than Niagara and louder than words describe. Hike the catwalks until you're standing in the spray, or take a boat straight into it."
+      },
+      {
+        "name": "Salta",
+        "notes": "Colonial architecture, empanadas salteñas, and the road north to the striped Quebrada de Humahuaca."
+      },
+      {
+        "name": "Ushuaia",
+        "notes": "The southernmost city in the world, at the edge of Tierra del Fuego, and the jumping-off point for Antarctica."
+      },
+      {
+        "name": "Córdoba",
+        "notes": "A Jesuit block on the UNESCO list, a big student population, and sierras just outside town for weekend escapes."
       }
     ],
     "food": [
@@ -988,6 +1144,26 @@
       {
         "name": "Agra",
         "notes": "The Taj Mahal at sunrise, before the heat and the crowds, is worth setting an alarm for. Everything else in the city exists a little in its shadow."
+      },
+      {
+        "name": "Udaipur",
+        "notes": "The city of lakes, with white palaces reflected on Lake Pichola and rooftop dinners at sunset."
+      },
+      {
+        "name": "Goa",
+        "notes": "Portuguese churches, cashew feni, laid-back beaches, and a cuisine all its own with vindaloo and xacuti."
+      },
+      {
+        "name": "Rishikesh",
+        "notes": "Yoga capital on the Ganges, suspension bridges, an evening aarti on the ghats, and the Himalayas starting just upstream."
+      },
+      {
+        "name": "Delhi",
+        "notes": "Old Delhi's spice market and paratha lane, Mughal tombs, and a food scene you could eat through for weeks."
+      },
+      {
+        "name": "Darjeeling",
+        "notes": "Tea estates on the hills, a toy train winding up from the plains, and Kanchenjunga at sunrise on a clear morning."
       }
     ],
     "food": [
@@ -1083,6 +1259,22 @@
       {
         "name": "Milford Sound",
         "notes": "Waterfalls pour off sheer cliffs into a fjord Rudyard Kipling called the eighth wonder of the world. Go by boat, ideally in the rain, when the falls multiply."
+      },
+      {
+        "name": "Wellington",
+        "notes": "A compact, windy capital with excellent coffee, the Te Papa museum, and a cable car up to the botanic garden."
+      },
+      {
+        "name": "Wanaka",
+        "notes": "Queenstown's quieter neighbor, with a lone tree standing in the lake and hikes up Roys Peak."
+      },
+      {
+        "name": "Bay of Islands",
+        "notes": "Over 140 subtropical islands, dolphins, and Waitangi, where the treaty that founded the country was signed."
+      },
+      {
+        "name": "Hobbiton (Matamata)",
+        "notes": "The film set kept as a real village of round green doors and gardens, with a pint at the Green Dragon at the end."
       }
     ],
     "food": [
@@ -1174,6 +1366,18 @@
       {
         "name": "Westfjords",
         "notes": "The remote arm of Iceland most tourists skip, which is exactly the point. Empty fjord roads, seal colonies, and a silence you can't find on the Ring Road."
+      },
+      {
+        "name": "Akureyri",
+        "notes": "The capital of the north, a small town by a long fjord with whale watching and the Mývatn lake area nearby."
+      },
+      {
+        "name": "Vík",
+        "notes": "Black sand beach, basalt sea stacks, and puffins on the cliffs at Dyrhólaey. Wild and windy in every season."
+      },
+      {
+        "name": "Golden Circle",
+        "notes": "Þingvellir's rift valley, the Geysir field, and Gullfoss in a single loop from Reykjavik."
       }
     ],
     "food": [
@@ -1265,6 +1469,22 @@
       {
         "name": "Tulum",
         "notes": "Mayan ruins on a clifftop above turquoise water, then cenotes hidden in the jungle just inland. Rent a bike and spend the day moving between both."
+      },
+      {
+        "name": "Guanajuato",
+        "notes": "A colorful college town of tunnels and alleys built into a canyon, with the Callejón del Beso and student serenades at night."
+      },
+      {
+        "name": "Puerto Vallarta",
+        "notes": "Cobblestone streets, a malecón full of sculptures, and jungle meeting the Pacific."
+      },
+      {
+        "name": "San Miguel de Allende",
+        "notes": "Pink stone church spires, rooftop bars, and an arts scene that has drawn painters for decades."
+      },
+      {
+        "name": "Puebla",
+        "notes": "The home of mole poblano and chiles en nogada, Talavera tile on the walls, and volcanoes on the horizon."
       }
     ],
     "food": [
@@ -1360,6 +1580,22 @@
       {
         "name": "Ayutthaya",
         "notes": "The ruined former capital, an easy day trip from Bangkok, where Buddha heads grow out of tree roots and crumbling temple spires catch the late sun."
+      },
+      {
+        "name": "Phuket",
+        "notes": "The big island for beaches and boat trips to Phi Phi and Phang Nga Bay, plus an old town of Sino-Portuguese shophouses."
+      },
+      {
+        "name": "Pai",
+        "notes": "A small mountain town of hot springs, canyons, and a walking street market every night."
+      },
+      {
+        "name": "Koh Samui",
+        "notes": "Coconut palms, quiet beaches on the south side, and easy hops to Koh Phangan and Ang Thong Marine Park."
+      },
+      {
+        "name": "Sukhothai",
+        "notes": "The first capital of Siam, with ruined temples and lotus ponds best explored by bicycle."
       }
     ],
     "food": [
@@ -1455,6 +1691,26 @@
       {
         "name": "Madrid",
         "notes": "The Prado on one afternoon, tapas-hopping through La Latina that night, and a siesta somewhere in between. Spain's capital moves later and louder than anywhere else in the country."
+      },
+      {
+        "name": "Valencia",
+        "notes": "The birthplace of paella, the futuristic City of Arts and Sciences, and a riverbed turned into a nine-kilometer park."
+      },
+      {
+        "name": "Málaga",
+        "notes": "Picasso's hometown, a Moorish fortress, and grilled sardines on the beach at chiringuitos."
+      },
+      {
+        "name": "Bilbao",
+        "notes": "The Guggenheim's titanium curves and pintxos bars in the old town. A good pairing with San Sebastián."
+      },
+      {
+        "name": "Córdoba",
+        "notes": "The Mezquita's red and white arches, and flower-filled patios that open to the public every May."
+      },
+      {
+        "name": "Mallorca",
+        "notes": "Calas with clear water, the Serra de Tramuntana's mountain villages, and Palma's Gothic cathedral on the harbor."
       }
     ],
     "food": [
@@ -1550,6 +1806,18 @@
       {
         "name": "Oslo",
         "notes": "A capital surrounded by fjord and forest, where you can be swimming in the harbor at lunch and hiking above the treeline by evening."
+      },
+      {
+        "name": "Geirangerfjord",
+        "notes": "Waterfalls tumbling down sheer walls into a deep, narrow fjord. One of the most photographed places in Scandinavia."
+      },
+      {
+        "name": "Stavanger",
+        "notes": "White wooden houses in the old town and the hike to Preikestolen, a flat rock 600 meters above Lysefjord."
+      },
+      {
+        "name": "Ålesund",
+        "notes": "A town rebuilt in Art Nouveau after a 1904 fire, with a view of turrets and islands from the Aksla stairs."
       }
     ],
     "food": [
@@ -1637,6 +1905,22 @@
       {
         "name": "Jeju Island",
         "notes": "Volcanic coastline, tangerine orchards, and waterfalls that locals treat the way others treat a weekend beach trip. Hallasan looms over all of it."
+      },
+      {
+        "name": "Jeonju",
+        "notes": "A hanok village of tiled roofs, and the city most famous for bibimbap. The food alone justifies the trip."
+      },
+      {
+        "name": "Gangneung",
+        "notes": "East coast beaches, a coffee street along the sea, and pine forests. The quick escape from Seoul."
+      },
+      {
+        "name": "Sokcho",
+        "notes": "The gateway to Seoraksan's granite peaks, with fresh squid from the harbor and fried chicken from the market."
+      },
+      {
+        "name": "Andong",
+        "notes": "Hahoe Folk Village by a river bend, mask dance festivals, and braised jjimdak chicken."
       }
     ],
     "food": [
@@ -1718,6 +2002,22 @@
       {
         "name": "Pamukkale",
         "notes": "Terraces of white mineral pools cascading down a hillside, warm enough to wade through. Ancient Hierapolis sits at the top, ruins scattered among the travertine."
+      },
+      {
+        "name": "Antalya",
+        "notes": "Kaleiçi's old harbor, Roman gates, and a turquoise coast lined with ancient ruins."
+      },
+      {
+        "name": "Ephesus (Selçuk)",
+        "notes": "One of the best preserved Roman cities anywhere, with the Library of Celsus and a theater for 25,000."
+      },
+      {
+        "name": "Fethiye",
+        "notes": "The starting point of the Lycian Way, the Ölüdeniz lagoon, and paragliders drifting down from Babadağ."
+      },
+      {
+        "name": "Bodrum",
+        "notes": "Whitewashed houses, a Crusader castle over the harbor, and the start of blue cruise sailing trips."
       }
     ],
     "food": [
@@ -1799,6 +2099,22 @@
       {
         "name": "Alexandria",
         "notes": "The Mediterranean coast's answer to Cairo's chaos: a corniche for evening walks, faded colonial architecture, and the ghost of the ancient library everywhere you look."
+      },
+      {
+        "name": "Giza",
+        "notes": "The pyramids and the Sphinx, with the Grand Egyptian Museum next door. Arrive at opening time."
+      },
+      {
+        "name": "Siwa Oasis",
+        "notes": "A remote oasis near the Libyan border with salt lakes to float in, date palms, and a mud-brick fortress."
+      },
+      {
+        "name": "Dahab",
+        "notes": "A laid-back Red Sea town for diving the Blue Hole, plus sunrise from Mount Sinai a short drive away."
+      },
+      {
+        "name": "Hurghada",
+        "notes": "Coral reefs, glass-bottom boats, and some of the easiest snorkeling on the Red Sea."
       }
     ],
     "food": [
@@ -1880,6 +2196,22 @@
       {
         "name": "Iguaçu Falls",
         "notes": "The Brazilian side gives you the panoramic view the Argentine side can't: hundreds of waterfalls spread across nearly two miles of jungle-lined cliff."
+      },
+      {
+        "name": "São Paulo",
+        "notes": "A huge city of museums, Japanese food in Liberdade, and a restaurant scene that can stand against any in the world."
+      },
+      {
+        "name": "Florianópolis",
+        "notes": "An island with 40-something beaches, lagoons, and fresh oysters."
+      },
+      {
+        "name": "Paraty",
+        "notes": "A colonial town of whitewashed houses and cobblestones that flood at high tide, between the mountains and the sea."
+      },
+      {
+        "name": "Lençóis Maranhenses",
+        "notes": "White dunes filled with blue rainwater lagoons between June and September. Unreal in person."
       }
     ],
     "food": [
@@ -1961,6 +2293,22 @@
       {
         "name": "Cairns / Great Barrier Reef",
         "notes": "Snorkel or dive straight off a boat into the world's largest reef system before it changes any further. Cairns is the easy jumping-off point."
+      },
+      {
+        "name": "Brisbane",
+        "notes": "A riverside city with a man-made beach downtown and the Gold Coast and Sunshine Coast on either side."
+      },
+      {
+        "name": "Perth",
+        "notes": "Isolated and sunny, with Rottnest Island's quokkas and Margaret River's wineries close by."
+      },
+      {
+        "name": "Hobart",
+        "notes": "MONA's provocative art, the Salamanca market, and Tasmania's wilderness starting just past the city limits."
+      },
+      {
+        "name": "Great Ocean Road",
+        "notes": "Limestone stacks of the Twelve Apostles, surf towns, and koalas in the gum trees along the way."
       }
     ],
     "food": [
@@ -2042,6 +2390,18 @@
       {
         "name": "Plitvice Lakes",
         "notes": "Sixteen terraced lakes connected by waterfalls and wooden footbridges, the water an impossible shade of turquoise-green. Go early, or go in shoulder season, it gets packed."
+      },
+      {
+        "name": "Zagreb",
+        "notes": "A capital of cafés and the Museum of Broken Relationships, with an Advent market regularly voted Europe's best."
+      },
+      {
+        "name": "Rovinj",
+        "notes": "A Venetian town on a peninsula in Istria, with truffles and olive oil from the hills behind it."
+      },
+      {
+        "name": "Zadar",
+        "notes": "The Sea Organ plays music with the waves, and the sunset there is famous for a reason."
       }
     ],
     "food": [
@@ -2123,6 +2483,18 @@
       {
         "name": "Chitwan National Park",
         "notes": "Swap the mountains for the jungle: rhinos, elephants, and if you're lucky, a Bengal tiger, all spotted from a dugout canoe or jeep safari."
+      },
+      {
+        "name": "Bhaktapur",
+        "notes": "A medieval city of brick squares, pagoda temples, and potters working in the open, with king curd in a clay bowl."
+      },
+      {
+        "name": "Lumbini",
+        "notes": "The birthplace of the Buddha, with monasteries built by countries from all over the Buddhist world."
+      },
+      {
+        "name": "Annapurna Base Camp",
+        "notes": "A trek through rhododendron forests and Gurung villages into a ring of 8,000-meter peaks."
       }
     ],
     "food": [
@@ -2204,6 +2576,18 @@
       {
         "name": "Varadero",
         "notes": "The beach Cuba is famous for: white sand, turquoise water, and resorts. Drive twenty minutes and you're back in the real, unpolished country."
+      },
+      {
+        "name": "Cienfuegos",
+        "notes": "A French-founded city of neoclassical buildings on a bay, calmer and tidier than Havana."
+      },
+      {
+        "name": "Santiago de Cuba",
+        "notes": "The Caribbean heart of Cuban music, with son played in the Casa de la Trova every night."
+      },
+      {
+        "name": "Cayo Santa María",
+        "notes": "A long causeway leads to white sand keys and some of the clearest water in the country."
       }
     ],
     "food": [
@@ -2285,6 +2669,22 @@
       {
         "name": "Interlaken",
         "notes": "Wedged between two lakes with the Jungfrau massif looming behind it, the unofficial adventure capital of Switzerland. Paraglide in, hike out."
+      },
+      {
+        "name": "Geneva",
+        "notes": "The lake's Jet d'Eau, international organizations, and a quick hop to Chamonix and Mont Blanc."
+      },
+      {
+        "name": "Lauterbrunnen",
+        "notes": "A valley of 72 waterfalls under sheer cliffs, with car-free mountain villages above."
+      },
+      {
+        "name": "Lugano",
+        "notes": "Italian-speaking Switzerland: palm trees, a lakeside promenade, and risotto instead of fondue."
+      },
+      {
+        "name": "Bern",
+        "notes": "A medieval old town of arcades and fountains, a bear park, and locals swimming down the Aare in summer."
       }
     ],
     "food": [
@@ -2366,6 +2766,26 @@
       {
         "name": "Bath",
         "notes": "Roman baths steaming beneath Georgian crescents, all built from the same honey-colored stone. Small enough to see in a day trip from London."
+      },
+      {
+        "name": "Cotswolds",
+        "notes": "Honey-colored stone villages, thatched roofs, and country pubs along walking paths."
+      },
+      {
+        "name": "York",
+        "notes": "Roman walls, the Gothic Minster, and the Shambles, a crooked medieval street of overhanging timber."
+      },
+      {
+        "name": "Isle of Skye",
+        "notes": "The Old Man of Storr, the Fairy Pools, and dramatic weather that changes every 15 minutes."
+      },
+      {
+        "name": "Liverpool",
+        "notes": "The Beatles, the waterfront docks, and football passion on both sides of Stanley Park."
+      },
+      {
+        "name": "Oxford",
+        "notes": "Dreaming spires, college quads, and punting on the Cherwell with a pint afterward."
       }
     ],
     "food": [
@@ -2451,6 +2871,22 @@
       {
         "name": "Toronto",
         "notes": "Canada's biggest city, endlessly multicultural: Kensington Market for vintage and food stalls, the islands for a ferry-ride escape, the CN Tower for the view everyone takes anyway."
+      },
+      {
+        "name": "Victoria",
+        "notes": "Gardens, a harbor of seaplanes, and afternoon tea at the Empress. Whale watching off the coast."
+      },
+      {
+        "name": "Jasper",
+        "notes": "Quieter than Banff, with a dark sky preserve, glacier-blue lakes, and elk wandering through town."
+      },
+      {
+        "name": "Halifax",
+        "notes": "A boardwalk waterfront, lobster rolls, and Peggy's Cove lighthouse on the rocks nearby."
+      },
+      {
+        "name": "Niagara Falls",
+        "notes": "The Horseshoe Falls up close from the boat, and Niagara-on-the-Lake's ice wine nearby."
       }
     ],
     "food": [
@@ -2536,6 +2972,26 @@
       {
         "name": "Xi'an",
         "notes": "Home to the Terracotta Army: thousands of life-size soldiers buried for over two thousand years and rediscovered by a farmer digging a well."
+      },
+      {
+        "name": "Hangzhou",
+        "notes": "West Lake's willows and pagodas, and Longjing tea fields in the hills around it."
+      },
+      {
+        "name": "Zhangjiajie",
+        "notes": "Sandstone pillars rising through the mist, connected by glass bridges and cliffside walkways."
+      },
+      {
+        "name": "Yunnan (Lijiang & Dali)",
+        "notes": "Old towns of canals and stone streets, Naxi and Bai cultures, and Tiger Leaping Gorge."
+      },
+      {
+        "name": "Suzhou",
+        "notes": "Classical gardens and canal streets, sometimes called the Venice of the East."
+      },
+      {
+        "name": "Hong Kong",
+        "notes": "Dim sum, the Star Ferry, and hiking trails a short bus ride from skyscrapers."
       }
     ],
     "food": [
@@ -2621,6 +3077,22 @@
       {
         "name": "Füssen / Neuschwanstein",
         "notes": "The castle that inspired Disney's, perched on a cliff above an alpine lake. Hike up to Marienbrücke for the view postcards can't quite capture."
+      },
+      {
+        "name": "Dresden",
+        "notes": "A baroque skyline rebuilt from rubble along the Elbe, and Saxon Switzerland's sandstone towers nearby."
+      },
+      {
+        "name": "Heidelberg",
+        "notes": "A ruined castle above a red-roofed old town and Germany's oldest university."
+      },
+      {
+        "name": "Rothenburg ob der Tauber",
+        "notes": "A walled medieval town that looks like a fairy tale, with Christmas decorations all year round."
+      },
+      {
+        "name": "Black Forest",
+        "notes": "Cuckoo clocks, dense pine woods, half-timbered villages, and the cake that bears its name."
       }
     ],
     "food": [
@@ -2702,6 +3174,18 @@
       {
         "name": "Sentosa Island",
         "notes": "A resort island connected by cable car, with a beach, a casino, and a nightly light show, all within sight of the container ships in the strait."
+      },
+      {
+        "name": "Kampong Glam",
+        "notes": "The golden domes of Sultan Mosque, Haji Lane's murals and indie shops, and Malay and Arab food."
+      },
+      {
+        "name": "Tiong Bahru",
+        "notes": "Art Deco public housing, a famous hawker market, and some of the best independent bakeries on the island."
+      },
+      {
+        "name": "Katong / Joo Chiat",
+        "notes": "Pastel Peranakan shophouses and the original laksa stalls of the east coast."
       }
     ],
     "food": [
@@ -2787,6 +3271,22 @@
       {
         "name": "Giethoorn",
         "notes": "A village with no roads, only canals and footbridges connecting thatched-roof farmhouses. Rent a quiet electric boat and drift through it."
+      },
+      {
+        "name": "Rotterdam",
+        "notes": "Modern architecture from the Cube Houses to the Markthal, and a harbor rebuilt after the war."
+      },
+      {
+        "name": "Haarlem",
+        "notes": "Amsterdam's calmer sibling, with a grand market square and the Frans Hals Museum."
+      },
+      {
+        "name": "Delft",
+        "notes": "Blue and white pottery, canals, and the view of the town that Vermeer painted."
+      },
+      {
+        "name": "Kinderdijk",
+        "notes": "Nineteen historic windmills along the canals, best visited at sunrise."
       }
     ],
     "food": [
@@ -3061,6 +3561,22 @@
       {
         "name": "Machu Picchu",
         "notes": "The Inca citadel in the clouds, reachable by train or a multi-day trek. Arrive at dawn, before the crowds, when the ruins are still wrapped in mist."
+      },
+      {
+        "name": "Sacred Valley",
+        "notes": "Inca terraces at Pisac and Ollantaytambo, the Moray rings, and the Maras salt pans."
+      },
+      {
+        "name": "Lake Titicaca (Puno)",
+        "notes": "The highest navigable lake in the world, with floating reed islands of the Uros people."
+      },
+      {
+        "name": "Huacachina",
+        "notes": "A palm-fringed oasis surrounded by giant dunes. Sandboarding and dune buggies at sunset."
+      },
+      {
+        "name": "Rainbow Mountain",
+        "notes": "Striped red, gold, and green slopes at 5,000 meters. A tough hike with a big payoff."
       }
     ],
     "food": [
@@ -3144,6 +3660,22 @@
       {
         "name": "Tayrona National Park",
         "notes": "Jungle meets Caribbean coastline: hike an hour or two through rainforest and come out on a beach with no roads in or out."
+      },
+      {
+        "name": "Bogotá",
+        "notes": "The Gold Museum, the colorful streets of La Candelaria, and Monserrate looking down on the city."
+      },
+      {
+        "name": "Santa Marta",
+        "notes": "The oldest city in Colombia and the starting point for the trek to the Lost City."
+      },
+      {
+        "name": "Guatapé",
+        "notes": "Brightly painted town walls and 740 steps up El Peñol for a view over a maze of lakes."
+      },
+      {
+        "name": "Cali",
+        "notes": "The world capital of salsa, with dance clubs open every night of the week."
       }
     ],
     "food": [
@@ -3227,6 +3759,22 @@
       {
         "name": "Easter Island",
         "notes": "Nearly 900 moai statues scattered across a volcanic island in the middle of the Pacific, more remote and more mysterious than any photo prepares you for."
+      },
+      {
+        "name": "Valparaíso",
+        "notes": "Painted houses on steep hills, historic funiculars, and street art on every wall."
+      },
+      {
+        "name": "Torres del Paine",
+        "notes": "Granite towers, blue glaciers, and the W Trek in Patagonia."
+      },
+      {
+        "name": "Puerto Varas",
+        "notes": "The Lake District, with a German heritage, kuchen, and the Osorno volcano across the water."
+      },
+      {
+        "name": "Chiloé",
+        "notes": "An island of wooden churches, stilt houses, and curanto cooked in a pit in the ground."
       }
     ],
     "food": [
@@ -3310,6 +3858,18 @@
       {
         "name": "Kruger National Park",
         "notes": "The Big Five, genuinely all five, spotted from a jeep or a self-drive rental. Stay inside the park at dawn and dusk, when the animals move most."
+      },
+      {
+        "name": "Stellenbosch",
+        "notes": "Wine farms with Cape Dutch architecture and mountain views, a short drive from Cape Town."
+      },
+      {
+        "name": "Durban",
+        "notes": "Warm Indian Ocean beaches, a golden mile promenade, and bunny chow curry in a bread loaf."
+      },
+      {
+        "name": "Garden Route",
+        "notes": "A coastal road of forests, lagoons, and beaches between Mossel Bay and Storms River."
       }
     ],
     "food": [
@@ -3393,6 +3953,18 @@
       {
         "name": "Amboseli National Park",
         "notes": "Elephant herds walking in front of Kilimanjaro's snowcapped peak, a combination that looks staged but happens daily. Quieter and smaller than the Mara."
+      },
+      {
+        "name": "Mombasa",
+        "notes": "The Swahili coast's old town, Fort Jesus, and white sand beaches at Diani to the south."
+      },
+      {
+        "name": "Lake Nakuru",
+        "notes": "Flamingos on the shore and both black and white rhinos in the park."
+      },
+      {
+        "name": "Mount Kenya",
+        "notes": "Africa's second-highest peak, with hiking routes through the forest and moorland."
       }
     ],
     "food": [
@@ -3476,6 +4048,18 @@
       {
         "name": "Dead Sea",
         "notes": "Float without trying, the salt doing all the work, then cake yourself in mineral mud on the shore. The lowest point on Earth, and it feels like it."
+      },
+      {
+        "name": "Aqaba",
+        "notes": "Red Sea coral reefs for snorkeling and diving, a short drive from Wadi Rum."
+      },
+      {
+        "name": "Jerash",
+        "notes": "One of the best preserved Roman cities outside Italy, with a colonnaded street and an oval plaza."
+      },
+      {
+        "name": "Dana Biosphere Reserve",
+        "notes": "A stone village and an eco-lodge above a desert canyon, and hikes down toward Feynan."
       }
     ],
     "food": [
@@ -3558,6 +4142,22 @@
       {
         "name": "Ella",
         "notes": "Tea plantations climbing every hillside, a train ride through them that's more scenic than the destination, and the Nine Arch Bridge everyone photographs from the same spot."
+      },
+      {
+        "name": "Colombo",
+        "notes": "The colonial Galle Face Green, busy Pettah markets, and a growing café and restaurant scene."
+      },
+      {
+        "name": "Nuwara Eliya",
+        "notes": "Little England in the hills, among tea plantations and cool misty mornings."
+      },
+      {
+        "name": "Mirissa",
+        "notes": "Whale watching, palm-lined beaches, and surf on the south coast."
+      },
+      {
+        "name": "Anuradhapura",
+        "notes": "An ancient capital of giant white stupas and a sacred bodhi tree over 2,000 years old."
       }
     ],
     "food": [
@@ -3641,6 +4241,22 @@
       {
         "name": "Uluwatu",
         "notes": "Clifftop temple, sunset Kecak fire dance, and surf breaks below that draw people from across the world. The most dramatic edge of Bali."
+      },
+      {
+        "name": "Jakarta",
+        "notes": "A huge capital with the old Dutch quarter of Kota Tua and food stalls everywhere."
+      },
+      {
+        "name": "Lombok",
+        "notes": "Bali's quieter neighbor, with Rinjani volcano and the Gili Islands just offshore."
+      },
+      {
+        "name": "Raja Ampat",
+        "notes": "Some of the richest marine life on Earth, around karst islands in West Papua."
+      },
+      {
+        "name": "Bromo",
+        "notes": "A smoking volcano in a sea of sand, seen at sunrise from the rim above."
       }
     ],
     "food": [
@@ -3724,6 +4340,26 @@
       {
         "name": "Boracay",
         "notes": "White Beach lives up to its name, powder-fine and impossibly long, though it's busier and glossier than the rest of the Philippines' island scene."
+      },
+      {
+        "name": "Siargao",
+        "notes": "The surf capital, with coconut palm roads, lagoons, and island-hopping."
+      },
+      {
+        "name": "Cebu",
+        "notes": "Whale sharks at Oslob, waterfalls at Kawasan, and lechon that is the best in the country."
+      },
+      {
+        "name": "Coron",
+        "notes": "Turquoise lakes in limestone cliffs, and shipwrecks from the war for divers."
+      },
+      {
+        "name": "Manila",
+        "notes": "The walled city of Intramuros, and a food scene of halo-halo, sisig, and adobo."
+      },
+      {
+        "name": "Banaue",
+        "notes": "Rice terraces carved into the mountains by hand over 2,000 years ago."
       }
     ],
     "food": [
@@ -3807,6 +4443,18 @@
       {
         "name": "Battambang",
         "notes": "Colonial shophouses, a bamboo train that's more thrill ride than transport, and a countryside pace that Siem Reap's temple crowds have already left behind."
+      },
+      {
+        "name": "Kep",
+        "notes": "A seaside town famous for crab cooked with fresh Kampot pepper at the crab market."
+      },
+      {
+        "name": "Koh Rong",
+        "notes": "Islands with white sand beaches and bioluminescent plankton at night."
+      },
+      {
+        "name": "Kratie",
+        "notes": "A sleepy Mekong town where rare Irrawaddy dolphins surface in the river."
       }
     ],
     "food": [
@@ -3890,6 +4538,18 @@
       {
         "name": "Kutná Hora",
         "notes": "A UNESCO old town, and just outside it, a chapel decorated entirely in human bones. Stranger and less crowded than most Prague day trips."
+      },
+      {
+        "name": "Brno",
+        "notes": "A university city with a modernist villa by Mies van der Rohe and a lively cocktail bar scene."
+      },
+      {
+        "name": "Olomouc",
+        "notes": "A baroque city with a UNESCO plague column and stinky cheese that locals love."
+      },
+      {
+        "name": "Bohemian Switzerland",
+        "notes": "Sandstone arches and gorges, with boat rides through a narrow canyon."
       }
     ],
     "food": [
@@ -3973,6 +4633,18 @@
       {
         "name": "Innsbruck",
         "notes": "The Alps practically inside the city limits: a cable car from downtown puts you above the clouds in twenty minutes."
+      },
+      {
+        "name": "Graz",
+        "notes": "A red-roofed old town, a modern art museum shaped like a blob, and pumpkin seed oil on everything."
+      },
+      {
+        "name": "Wachau Valley",
+        "notes": "Apricot orchards, vineyards, and the Melk Abbey along the Danube."
+      },
+      {
+        "name": "Zell am See",
+        "notes": "A lake town with a glacier above it for skiing in summer and hiking all year."
       }
     ],
     "food": [
@@ -4056,6 +4728,18 @@
       {
         "name": "Tokaj",
         "notes": "Hungary's wine country, famous for sweet Tokaji Aszú that kings once demanded by the barrel. Cellar tours through hillside towns most tourists never reach."
+      },
+      {
+        "name": "Pécs",
+        "notes": "A warm southern city with Ottoman mosques, early Christian tombs, and Zsolnay ceramics."
+      },
+      {
+        "name": "Szentendre",
+        "notes": "An artist town on the Danube with colorful houses, galleries, and a marzipan museum."
+      },
+      {
+        "name": "Debrecen",
+        "notes": "The second city, with a big reformed church and the Hortobágy steppe nearby."
       }
     ],
     "food": [
@@ -4139,6 +4823,18 @@
       {
         "name": "Visby",
         "notes": "A medieval walled town on the island of Gotland, roses climbing over ruins, summer light that barely fades before it's morning again."
+      },
+      {
+        "name": "Malmö",
+        "notes": "A diverse coastal city with falafel culture, a twisting tower, and a bridge to Copenhagen."
+      },
+      {
+        "name": "Uppsala",
+        "notes": "A university town with Viking burial mounds and Scandinavia's biggest cathedral."
+      },
+      {
+        "name": "Stockholm Archipelago",
+        "notes": "Thirty thousand islands, red cottages, and saunas by the water, a ferry ride from the city."
       }
     ],
     "food": [
@@ -4222,6 +4918,18 @@
       {
         "name": "Ras Al Khaimah",
         "notes": "The UAE's quieter, wilder emirate: the Hajar Mountains, the world's longest zipline, and beaches with a fraction of Dubai's crowd."
+      },
+      {
+        "name": "Sharjah",
+        "notes": "The cultural capital, with museums, art biennials, and a restored heritage area."
+      },
+      {
+        "name": "Fujairah",
+        "notes": "The east coast, with mountains meeting the Gulf of Oman and good diving."
+      },
+      {
+        "name": "Liwa Oasis",
+        "notes": "Some of the tallest sand dunes in the world, at the edge of the Empty Quarter."
       }
     ],
     "food": [
@@ -4305,6 +5013,22 @@
       {
         "name": "Osa Peninsula",
         "notes": "National Geographic once called it the most biologically intense place on Earth. Corcovado's trails are thick with monkeys, tapirs, and scarlet macaws."
+      },
+      {
+        "name": "Tamarindo",
+        "notes": "A surf town on the Pacific with good beginner waves and sunset every evening on the beach."
+      },
+      {
+        "name": "Puerto Viejo",
+        "notes": "A Caribbean side of reggae, Afro-Caribbean rice and beans in coconut milk, and jungle beaches."
+      },
+      {
+        "name": "Tortuguero",
+        "notes": "Canals through the rainforest, reachable only by boat or plane, where sea turtles nest."
+      },
+      {
+        "name": "San José",
+        "notes": "The capital, with museums of pre-Columbian gold and jade and the Central Market's sodas."
       }
     ],
     "food": [
@@ -4388,6 +5112,18 @@
       {
         "name": "Zakopane",
         "notes": "The gateway to the Tatra Mountains, wooden highlander architecture, and oscypek cheese sold smoking hot off the grill in the main square."
+      },
+      {
+        "name": "Wrocław",
+        "notes": "A market square ringed with colorful houses, and hundreds of tiny bronze dwarfs hidden around town."
+      },
+      {
+        "name": "Toruń",
+        "notes": "Copernicus's birthplace, with a Gothic old town and gingerbread made since the Middle Ages."
+      },
+      {
+        "name": "Poznań",
+        "notes": "A Renaissance town hall where mechanical goats butt heads at noon."
       }
     ],
     "food": [
@@ -4471,6 +5207,18 @@
       {
         "name": "Antwerp",
         "notes": "A fashion and diamond capital with a Gothic cathedral at its center and a port that's shaped the city's wealth for centuries."
+      },
+      {
+        "name": "Leuven",
+        "notes": "A lively university town with a Gothic town hall and the longest bar in Europe."
+      },
+      {
+        "name": "Dinant",
+        "notes": "A town on the Meuse under a cliff-top citadel, and the birthplace of the saxophone."
+      },
+      {
+        "name": "Liège",
+        "notes": "A gritty, friendly city with a 374-step staircase and the best waffles in the country."
       }
     ],
     "food": [
@@ -4556,6 +5304,18 @@
       {
         "name": "Skagen",
         "notes": "The northernmost tip of Denmark, where the North Sea and Baltic literally collide in a visible line of clashing waves. Light so famous it made the town's name among painters."
+      },
+      {
+        "name": "Roskilde",
+        "notes": "A Viking Ship Museum, a cathedral of royal tombs, and a big summer music festival."
+      },
+      {
+        "name": "Ribe",
+        "notes": "The oldest town in Denmark, with cobblestone streets and a night watchman's tour."
+      },
+      {
+        "name": "Bornholm",
+        "notes": "An island in the Baltic of round churches, smoked herring, and long beaches."
       }
     ],
     "food": [
