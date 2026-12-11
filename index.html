@@ -4362,6 +4362,8 @@ document.addEventListener('click', function(e) {
   animation:petBubbleIn 0.22s cubic-bezier(0.34,1.56,0.64,1) both;
 }
 #pet-bubble.hidden{display:none;}
+/* fitBubble() caps this on short windows so the bubble scrolls instead of running off screen */
+#pet-bubble-inner{overflow-y:auto;overscroll-behavior:contain;}
 @keyframes petBubbleIn{
   from{opacity:0;transform:scale(0.85) translateY(8px);}
   to  {opacity:1;transform:scale(1) translateY(0);}
@@ -4830,6 +4832,7 @@ document.addEventListener('click', function(e) {
     var below = y < window.innerHeight / 2, left = x < window.innerWidth / 2;
     wrap.classList.toggle('below', below);
     wrap.classList.toggle('left', left);
+    fitBubble(y);
     wrap.style.right = 'auto'; wrap.style.bottom = 'auto';
     // anchor the wrapper so the character, not the bubble, lands at (x, y)
     var cr = charWrap.getBoundingClientRect(), wr = wrap.getBoundingClientRect();
@@ -4838,6 +4841,18 @@ document.addEventListener('click', function(e) {
     wrap.style.top = (y - offY) + 'px';
     return {x: x, y: y};
   }
+  // Cap the bubble's content height to the room between Pumkin (body top at charTop) and the
+  // window edge the bubble opens toward, so tall bubbles scroll instead of getting cut off.
+  function fitBubble(charTop) {
+    var b = document.getElementById('pet-bubble'), inner = document.getElementById('pet-bubble-inner');
+    inner.style.maxHeight = '';
+    if (b.classList.contains('hidden')) return;
+    var br = b.getBoundingClientRect(), cr = charWrap.getBoundingClientRect();
+    var avail = wrap.classList.contains('below')
+      ? window.innerHeight - 8 - (charTop + (br.top - cr.top))
+      : charTop - (cr.top - br.bottom) - 8;
+    if (br.height > avail) inner.style.maxHeight = Math.max(60, avail - (br.height - inner.offsetHeight)) + 'px';
+  }
   var savedPos = null;
   try { savedPos = JSON.parse(localStorage.getItem(PET_LS + '-pos') || 'null'); } catch (e) {}
   function applySaved() {
@@ -4845,9 +4860,16 @@ document.addEventListener('click', function(e) {
     placeAt(savedPos.fx * window.innerWidth, savedPos.fy * window.innerHeight);
   }
   // the bubble changes the wrapper's size, so re-anchor whenever it opens or closes
-  new MutationObserver(function() { if (savedPos && !dragging) applySaved(); })
+  // and refit when its content changes while open
+  function refit() {
+    if (dragging) return;
+    if (savedPos) applySaved(); else fitBubble(charWrap.getBoundingClientRect().top);
+  }
+  new MutationObserver(refit)
     .observe(document.getElementById('pet-bubble'), {attributes: true, attributeFilter: ['class']});
-  window.addEventListener('resize', applySaved);
+  new MutationObserver(refit)
+    .observe(document.getElementById('pet-bubble-inner'), {childList: true, subtree: true, characterData: true});
+  window.addEventListener('resize', refit);
 
   var down = null;
   charWrap.addEventListener('pointerdown', function(e) {
@@ -4946,17 +4968,15 @@ document.addEventListener('click', function(e) {
   applySaved();
   badge();
 
-  var seen = null;
-  try { seen = localStorage.getItem(PET_LS); localStorage.setItem(PET_LS, '1'); } catch (e) { seen = '1'; }
-  if (!seen) {
-    setTimeout(function() {
-      document.getElementById('pet-bubble-inner').innerHTML =
-        '<div class="pet-msg">' + getGreeting() + ' I\'m <strong>Pumkin</strong>. Click me for tips.</div>';
-      clearTimeout(_navCloseTimer);
-      _navCloseTimer = setTimeout(function() { document.getElementById('pet-bubble').classList.add('hidden'); }, 6000);
-      openBubble(); excite();
-    }, 1800);
-  }
+  // Introduce Pumkin on every page load, unless the visitor already opened the bubble.
+  setTimeout(function() {
+    if (!document.getElementById('pet-bubble').classList.contains('hidden')) return;
+    document.getElementById('pet-bubble-inner').innerHTML =
+      '<div class="pet-msg">' + getGreeting() + ' I\'m <strong>Pumkin</strong>. Click me for tips.</div>';
+    clearTimeout(_navCloseTimer);
+    _navCloseTimer = setTimeout(function() { document.getElementById('pet-bubble').classList.add('hidden'); }, 6000);
+    openBubble(); excite();
+  }, 1800);
 })();
 
 /* ══════════════════════════════════════════════════════════
