@@ -250,13 +250,6 @@
     .filter-input:focus, .filter-select:focus { border-color: var(--text-3); color: var(--text-1); }
     .filter-select { max-width: 100%; cursor: pointer; }
 
-    /* ── Result count ── */
-    .count {
-      font-family: 'Geist Mono', monospace; font-size: 0.875rem;
-      letter-spacing: 1px; text-transform: uppercase;
-      color: var(--text-4); padding: 14px 0 0;
-    }
-
     /* ── Director list ── */
     .director-list { margin-top: 0; }
 
@@ -898,7 +891,6 @@
       <div class="tag-strip tag-strip-more" id="tag-strip-more" hidden></div>
     </div>
 
-    <div class="count" id="result-count"></div>
     <div class="director-list" id="director-list"></div>
 
   </div>
@@ -1040,8 +1032,6 @@
     }
     const isDefault = !searchQ && !activeTag && !activeNat;
     render(r, isDefault);
-    const noun = currentSection === 'directors' ? 'director' : 'actor';
-    document.getElementById('result-count').textContent = `${r.length} ${noun}${r.length !== 1 ? 's' : ''}`;
   }
 
   function buildNatSelect() {
