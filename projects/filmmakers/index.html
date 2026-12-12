@@ -1,10 +1,16 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Auteurs: Directors I Admire</title>
   <meta name="description" content="A personal tribute to the filmmakers who shaped the way I see.">
+  <script>
+    try {
+      const theme = localStorage.getItem('auteurs-theme-v2');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,400&display=swap" rel="stylesheet">
@@ -1243,13 +1249,11 @@
   });
 
   function toggleTheme() {
-    const cur = document.documentElement.dataset.theme || 'dark';
+    const cur = document.documentElement.dataset.theme;
     const next = cur === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
-    localStorage.setItem('auteurs-theme-v2', next);
+    try { localStorage.setItem('auteurs-theme-v2', next); } catch {}
   }
-  const st = localStorage.getItem('auteurs-theme-v2') || 'dark';
-  document.documentElement.dataset.theme = st;
 
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && currentDetailId !== null) { goBack(); return; }
