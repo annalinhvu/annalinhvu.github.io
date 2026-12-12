@@ -340,8 +340,6 @@
       display: flex; flex-wrap: wrap; gap: 5px;
       flex: 1;
     }
-    .tag-strip-more { flex-basis: 100%; }
-    .tag-strip-more[hidden] { display: none; }
     .style-tag-btn {
       font-family: 'Geist', system-ui, sans-serif; font-weight: 400; font-size: 0.875rem;
       color: color-mix(in srgb, var(--text-2) 70%, var(--text-3)); border: 1px solid var(--border-h);
@@ -881,14 +879,12 @@
 
     <div class="filter-bar">
       <div class="tag-strip" id="tag-strip">
-        <button type="button" class="style-tag-btn" id="tag-more-btn" aria-expanded="false" aria-controls="tag-strip-more" hidden>More</button>
         <button type="button" class="tag-clear-btn" id="tag-clear-btn" hidden>Clear tag</button>
       </div>
       <div class="filter-aux">
         <select class="filter-select" id="nat-select" aria-label="Filter by nationality"></select>
         <input class="filter-input" id="search-input" type="search" placeholder="Search…" aria-label="Search directors">
       </div>
-      <div class="tag-strip tag-strip-more" id="tag-strip-more" hidden></div>
     </div>
 
     <div class="director-list" id="director-list"></div>
@@ -912,14 +908,10 @@
   let activeNat = '';
   let stimer = null;
 
-  const VISIBLE_TAG_LIMIT = 6;
-  const TOTAL_TAG_LIMIT = 12;
+  const TAG_LIMIT = 12;
   const tagStrip = document.getElementById('tag-strip');
-  const extraTagStrip = document.getElementById('tag-strip-more');
-  const moreTagButton = document.getElementById('tag-more-btn');
   const clearTagButton = document.getElementById('tag-clear-btn');
 
-  moreTagButton.addEventListener('click', () => setMoreTagsVisible(extraTagStrip.hidden));
   clearTagButton.addEventListener('click', () => setTag(''));
 
   function switchSection(section) {
@@ -981,30 +973,19 @@
   function buildTagStrip() {
     const counts = new Map();
     all.forEach(f => (f.style_tags || []).forEach(tag => counts.set(tag, (counts.get(tag) || 0) + 1)));
-    const rankedTags = [...counts].sort((a, b) => b[1] - a[1]).slice(0, TOTAL_TAG_LIMIT);
-    const frequentTags = document.createDocumentFragment();
-    const extraTags = document.createDocumentFragment();
-    for (const [index, [tag]] of rankedTags.entries()) {
+    const rankedTags = [...counts].sort((a, b) => b[1] - a[1]).slice(0, TAG_LIMIT);
+    const buttons = document.createDocumentFragment();
+    for (const [tag] of rankedTags) {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'style-tag-btn';
       button.dataset.styleTag = tag;
       button.textContent = tag;
       button.addEventListener('click', () => setTag(tag));
-      const target = index < VISIBLE_TAG_LIMIT ? frequentTags : extraTags;
-      target.append(button);
+      buttons.append(button);
     }
-    tagStrip.replaceChildren(frequentTags, moreTagButton, clearTagButton);
-    extraTagStrip.replaceChildren(extraTags);
-    moreTagButton.hidden = !extraTagStrip.childElementCount;
-    setMoreTagsVisible(false);
+    tagStrip.replaceChildren(buttons, clearTagButton);
     updateTagSelection();
-  }
-
-  function setMoreTagsVisible(visible) {
-    extraTagStrip.hidden = !visible;
-    moreTagButton.setAttribute('aria-expanded', String(visible));
-    moreTagButton.textContent = visible ? 'Less' : `More (${extraTagStrip.childElementCount})`;
   }
 
   function updateTagSelection() {
