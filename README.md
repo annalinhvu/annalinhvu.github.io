@@ -59,7 +59,9 @@ An interactive map of New York City's independent film community, including cine
 
 ### Auteurs
 
-A personal filmography archive featuring directors and performers whose work I admire. Includes biographies, curated filmographies, synopses, and photography, with options to explore by era, nationality, and style.
+[View Project ↗](https://annalinhvu.github.io/projects/filmmakers/)
+
+A personal filmography archive featuring directors and performers whose work I admire. Includes biographies, curated filmographies, synopses, and photography, with options to explore by era, nationality, and style. The [Zhang Yimou profile](https://annalinhvu.github.io/projects/filmmakers/#director-90) includes 11 films and a guide to starting with *Raise the Red Lantern*.
 
 **Stack:** HTML · JSON · JavaScript
 

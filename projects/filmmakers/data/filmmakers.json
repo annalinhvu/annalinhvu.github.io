@@ -6918,5 +6918,197 @@
     ],
     "quote": "I'm in the image. I am the image.",
     "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Carolee_Schneemann_circa_2003.jpg/500px-Carolee_Schneemann_circa_2003.jpg"
+  },
+  {
+    "id": 90,
+    "name": "Zhang Yimou",
+    "nationality": "chinese",
+    "birth_year": 1950,
+    "death_year": null,
+    "era": "contemporary",
+    "tagline": "A cinematographer's eye turned on color, ritual, and stubborn ordinary people",
+    "bio": "Zhang Yimou grew up in Xi'an and spent the Cultural Revolution working on a farm and in a textile mill before entering the Beijing Film Academy when it reopened. He started as a cinematographer, shooting Chen Kaige's Yellow Earth, and his first film as director, Red Sorghum, won the Golden Bear in Berlin. With Gong Li he made a run of films in the late 1980s and early 1990s, Ju Dou, Raise the Red Lantern, The Story of Qiu Ju, To Live, that put the Fifth Generation on the world map, and several of them were banned at home for a time. Later he moved to quieter rural stories, then to the wuxia epics Hero and House of Flying Daggers, and directed the opening ceremony of the 2008 Beijing Olympics.",
+    "why": "Zhang thinks in color the way other directors think in dialogue. A red lantern, a vat of dye, a field of sorghum carries the whole emotional argument of a scene. Under the spectacle there is always someone small and stubborn refusing to give in.",
+    "notable_films": [
+      {
+        "title": "Red Sorghum",
+        "year": 1987,
+        "synopsis": "In 1920s rural China a young woman sent to marry a leprous winery owner ends up running the winery with the porter who loves her, until the Japanese invasion reaches their village.",
+        "why_watch": "Zhang's debut as director and the film that won China its first Golden Bear. Earthy, bawdy and violent, it announced Gong Li and a new kind of Chinese cinema at the same time.",
+        "visual_style": "Shot by Gu Changwei. Red saturates everything: wine, sorghum, the sun, the blood. The swaying sorghum field is filmed as pure physical desire.",
+        "themes": [
+          "desire",
+          "folk myth",
+          "resistance",
+          "the land"
+        ],
+        "runtime": 91
+      },
+      {
+        "title": "Ju Dou",
+        "year": 1990,
+        "synopsis": "A young wife bought by an old, abusive dye-mill owner starts an affair with his nephew. Their son grows up inside the secret, and the household turns on itself.",
+        "why_watch": "Co-directed with Yang Fengliang, this claustrophobic tragedy was the first Chinese film nominated for the foreign language Oscar.",
+        "visual_style": "Gu Changwei and Yang Lun frame bolts of dyed cloth as curtains of color, with yellow and red suggesting desire and guilt.",
+        "themes": [
+          "patriarchy",
+          "forbidden love",
+          "guilt",
+          "inheritance"
+        ],
+        "runtime": 95
+      },
+      {
+        "title": "Raise the Red Lantern",
+        "year": 1991,
+        "synopsis": "A university student becomes the fourth wife of a wealthy master in the 1920s. Each night a red lantern is lit outside the courtyard of the wife he will visit, and the women compete for it.",
+        "why_watch": "Zhang's most controlled film and Gong Li's best performance. The master's face is almost never shown, which makes the system, not the man, the villain.",
+        "visual_style": "Symmetrical, near-static compositions by Zhao Fei. The courtyards work like cells, and the lanterns turn privilege into a quiet threat.",
+        "themes": [
+          "power as ritual",
+          "women as rivals",
+          "confinement",
+          "tradition"
+        ],
+        "runtime": 125
+      },
+      {
+        "title": "The Story of Qiu Ju",
+        "year": 1992,
+        "synopsis": "A pregnant peasant woman whose husband was kicked by the village chief walks, rides and argues her way up the legal system to get an apology.",
+        "why_watch": "A complete change of style that won the Golden Lion. Gentle, funny and quietly pointed about bureaucracy.",
+        "visual_style": "Much of it shot with hidden cameras among real villagers and city crowds, with Gong Li blending into everyday life. Close to documentary.",
+        "themes": [
+          "justice",
+          "bureaucracy",
+          "dignity",
+          "persistence"
+        ],
+        "runtime": 110
+      },
+      {
+        "title": "To Live",
+        "year": 1994,
+        "synopsis": "A gambler loses the family fortune and lives on through civil war, the Great Leap Forward and the Cultural Revolution, holding his family together as history takes from them again and again.",
+        "why_watch": "Zhang's most moving film, Grand Prix at Cannes and Best Actor for Ge You. It was banned in China and Zhang was barred from filmmaking for a time.",
+        "visual_style": "Plainer than his color experiments. Shadow puppet theater runs through the film as a small, lasting thread of joy.",
+        "themes": [
+          "survival",
+          "family",
+          "history's cruelty",
+          "endurance"
+        ],
+        "runtime": 132
+      },
+      {
+        "title": "Not One Less",
+        "year": 1999,
+        "synopsis": "A 13-year-old substitute teacher in a poor village is told to keep every pupil until the teacher returns. When one boy leaves for the city to find work, she goes after him.",
+        "why_watch": "Golden Lion winner played entirely by non-actors using their own names. Simple, stubborn and very warm.",
+        "visual_style": "Shot by Hou Yong in a near-documentary style, a long way from the lantern years.",
+        "themes": [
+          "rural poverty",
+          "education",
+          "persistence",
+          "the city"
+        ],
+        "runtime": 106
+      },
+      {
+        "title": "The Road Home",
+        "year": 1999,
+        "synopsis": "A man returns to his village for his father's funeral and remembers how his parents met: a young woman who fell for the new schoolteacher and waited for him.",
+        "why_watch": "Zhang Ziyi's first film and Zhang's most tender one. Berlin Grand Jury Prize.",
+        "visual_style": "The present is in black and white, the remembered love story in rich color. Golden birch woods and a red jacket against the snow.",
+        "themes": [
+          "first love",
+          "memory",
+          "devotion",
+          "rural life"
+        ],
+        "runtime": 89
+      },
+      {
+        "title": "Hero",
+        "year": 2002,
+        "synopsis": "A nameless swordsman tells the King of Qin how he killed three assassins. The King answers with his own version, and the story is retold until the truth comes out.",
+        "why_watch": "The film that opened the era of Chinese blockbusters and became a US box office number one. The politics of unity over freedom is still argued about.",
+        "visual_style": "Christopher Doyle shot each version of the story in its own color: red, blue, white, green. Fights happen in falling leaves and over still lakes.",
+        "themes": [
+          "unity vs. freedom",
+          "storytelling",
+          "sacrifice",
+          "power"
+        ],
+        "runtime": 99
+      },
+      {
+        "title": "House of Flying Daggers",
+        "year": 2004,
+        "synopsis": "In the last years of the Tang dynasty, a police captain poses as a rebel to follow a blind dancer to a secret rebel group. Two men end up loving her.",
+        "why_watch": "Zhang's most romantic wuxia film. The bamboo forest fight and the echo game are among the great set pieces of the genre.",
+        "visual_style": "Zhao Xiaoding shoots it in greens and golds that turn white as snow falls during the final duel.",
+        "themes": [
+          "love vs. duty",
+          "disguise",
+          "loyalty",
+          "fate"
+        ],
+        "runtime": 119
+      },
+      {
+        "title": "Coming Home",
+        "year": 2014,
+        "synopsis": "A political prisoner returns home after the Cultural Revolution to find that his wife no longer recognizes him, though she still goes to the station every month to meet him.",
+        "why_watch": "Zhang and Gong Li together again, in a small, devastating film about memory and what the Cultural Revolution did to ordinary families.",
+        "visual_style": "Quiet and restrained. Low light, cramped apartments, and the railway station as the place where she keeps waiting.",
+        "themes": [
+          "memory",
+          "loss",
+          "devotion",
+          "the Cultural Revolution"
+        ],
+        "runtime": 111
+      },
+      {
+        "title": "Shadow",
+        "year": 2018,
+        "synopsis": "In the Three Kingdoms era a commander secretly trains a lookalike to take his place at court and in battle, and the double starts to want his own life.",
+        "why_watch": "A late-career surprise that won Golden Horses for best director and visual effects. Zhang drains his famous palette almost entirely.",
+        "visual_style": "Shot by Zhao Xiaoding to look like ink-wash painting, nearly black and white, with only skin and blood in color. The umbrella fight in the rain is unforgettable.",
+        "themes": [
+          "the double",
+          "power",
+          "yin and yang",
+          "identity"
+        ],
+        "runtime": 116
+      }
+    ],
+    "style_tags": [
+      "visual-poetry",
+      "epic",
+      "political",
+      "melodrama"
+    ],
+    "start_with": {
+      "film": "Raise the Red Lantern",
+      "year": 1991,
+      "note": "Everything Zhang does well is here: color with meaning, Gong Li at her best, and a story about power told almost entirely through ritual and architecture."
+    },
+    "key_themes": [
+      "women under patriarchy",
+      "endurance of ordinary people",
+      "color as emotion",
+      "history pressing on families"
+    ],
+    "quote": "",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Zhang_Yimou_from_%22Full_River_Red%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_%2853347207442%29_%28cropped%29.jpg/500px-Zhang_Yimou_from_%22Full_River_Red%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_%2853347207442%29_%28cropped%29.jpg",
+    "photo_credit": {
+      "author": "Dick Thomas Johnson (cropped)",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhang_Yimou_from_%22Full_River_Red%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_(53347207442)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    }
   }
 ]
