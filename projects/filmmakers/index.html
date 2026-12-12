@@ -157,7 +157,7 @@
     .theme-btn:hover { color: var(--text-1); }
 
     /* ── Page ── */
-    .page { max-width: 1100px; margin: 0 auto; padding: 28px 40px 120px; }
+    .page { max-width: 1440px; margin: 0 auto; padding: 28px 40px 120px; }
 
     /* ── Header ── */
     .head { margin-bottom: 56px; }
@@ -347,6 +347,8 @@
       display: flex; flex-wrap: wrap; gap: 5px;
       flex: 1;
     }
+    .tag-strip-more { flex-basis: 100%; }
+    .tag-strip-more[hidden] { display: none; }
     .style-tag-btn {
       font-family: 'Geist', system-ui, sans-serif; font-weight: 400; font-size: 0.875rem;
       color: color-mix(in srgb, var(--text-2) 70%, var(--text-3)); border: 1px solid var(--border-h);
@@ -375,7 +377,7 @@
     /* ══════════════════════════════════════
        DETAIL VIEW
     ══════════════════════════════════════ */
-    #view-detail { display: none; }
+    #view-detail { display: none; max-width: 1020px; margin-inline: auto; }
 
     .detail-back {
       font-family: 'Geist', system-ui, sans-serif; font-weight: 400; font-size: 0.875rem;
@@ -885,11 +887,15 @@
     </div>
 
     <div class="filter-bar">
-      <div class="tag-strip" id="tag-strip"></div>
+      <div class="tag-strip" id="tag-strip">
+        <button type="button" class="style-tag-btn" id="tag-more-btn" aria-expanded="false" aria-controls="tag-strip-more" hidden>More</button>
+        <button type="button" class="tag-clear-btn" id="tag-clear-btn" hidden>Clear tag</button>
+      </div>
       <div class="filter-aux">
         <select class="filter-select" id="nat-select" aria-label="Filter by nationality"></select>
         <input class="filter-input" id="search-input" type="search" placeholder="Search…" aria-label="Search directors">
       </div>
+      <div class="tag-strip tag-strip-more" id="tag-strip-more" hidden></div>
     </div>
 
     <div class="count" id="result-count"></div>
@@ -915,6 +921,13 @@
   let stimer = null;
 
   const STRIP_MIN_COUNT = { directors: 6, actors: 3 };
+  const tagStrip = document.getElementById('tag-strip');
+  const extraTagStrip = document.getElementById('tag-strip-more');
+  const moreTagButton = document.getElementById('tag-more-btn');
+  const clearTagButton = document.getElementById('tag-clear-btn');
+
+  moreTagButton.addEventListener('click', () => setMoreTagsVisible(extraTagStrip.hidden));
+  clearTagButton.addEventListener('click', () => setTag(''));
 
   function switchSection(section) {
     if (section === currentSection) return;
@@ -973,22 +986,47 @@
   let spotlightId = null;
 
   function buildTagStrip() {
-    const counts = {};
-    all.forEach(f => (f.style_tags || []).forEach(t => { counts[t] = (counts[t] || 0) + 1; }));
-    const minCount = STRIP_MIN_COUNT[currentSection] || 3;
-    const stripTags = Object.entries(counts)
-      .filter(([, n]) => n >= minCount)
-      .sort((a, b) => b[1] - a[1])
-      .map(([t]) => t);
-    const el = document.getElementById('tag-strip');
-    el.innerHTML = stripTags.map(t =>
-      `<button class="style-tag-btn${activeTag === t ? ' active' : ''}" onclick="setTag('${t}')">${t}</button>`
-    ).join('') + (activeTag ? `<button class="tag-clear-btn" onclick="setTag('')">✕ clear</button>` : '');
+    const counts = new Map();
+    all.forEach(f => (f.style_tags || []).forEach(tag => counts.set(tag, (counts.get(tag) || 0) + 1)));
+    const minCount = STRIP_MIN_COUNT[currentSection];
+    const frequentTags = document.createDocumentFragment();
+    const extraTags = document.createDocumentFragment();
+    for (const [tag, count] of [...counts].sort((a, b) => b[1] - a[1])) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'style-tag-btn';
+      button.dataset.styleTag = tag;
+      button.textContent = tag;
+      button.addEventListener('click', () => setTag(tag));
+      const target = count >= minCount ? frequentTags : extraTags;
+      target.append(button);
+    }
+    tagStrip.replaceChildren(frequentTags, moreTagButton, clearTagButton);
+    extraTagStrip.replaceChildren(extraTags);
+    moreTagButton.hidden = !extraTagStrip.childElementCount;
+    setMoreTagsVisible(false);
+    updateTagSelection();
+  }
+
+  function setMoreTagsVisible(visible) {
+    extraTagStrip.hidden = !visible;
+    moreTagButton.setAttribute('aria-expanded', String(visible));
+    moreTagButton.textContent = visible ? 'Less' : `More (${extraTagStrip.childElementCount})`;
+  }
+
+  function updateTagSelection() {
+    for (const button of document.querySelectorAll('[data-style-tag]')) {
+      const selected = button.dataset.styleTag === activeTag;
+      button.classList.toggle('active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    }
+    clearTagButton.hidden = !activeTag;
+    clearTagButton.textContent = `Clear ${activeTag}`;
   }
 
   function setTag(tag) {
     activeTag = tag;
-    buildTagStrip();
+    updateTagSelection();
     applyFilters();
   }
 
@@ -1202,10 +1240,8 @@
   }
 
   function browseTag(tag) {
-    activeTag = tag;
     showCatalog();
-    buildTagStrip();
-    applyFilters();
+    setTag(tag);
     history.pushState(null, '', location.pathname);
   }
 
