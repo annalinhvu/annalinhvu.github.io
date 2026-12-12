@@ -157,7 +157,7 @@
     .theme-btn:hover { color: var(--text-1); }
 
     /* ── Page ── */
-    .page { max-width: 1440px; margin: 0 auto; padding: 28px 40px 120px; }
+    .page { max-width: 1260px; margin: 0 auto; padding: 28px 40px 120px; }
 
     /* ── Header ── */
     .head { margin-bottom: 56px; }
@@ -912,7 +912,8 @@
   let activeNat = '';
   let stimer = null;
 
-  const STRIP_MIN_COUNT = { directors: 6, actors: 3 };
+  const VISIBLE_TAG_LIMIT = 6;
+  const TOTAL_TAG_LIMIT = 12;
   const tagStrip = document.getElementById('tag-strip');
   const extraTagStrip = document.getElementById('tag-strip-more');
   const moreTagButton = document.getElementById('tag-more-btn');
@@ -980,17 +981,17 @@
   function buildTagStrip() {
     const counts = new Map();
     all.forEach(f => (f.style_tags || []).forEach(tag => counts.set(tag, (counts.get(tag) || 0) + 1)));
-    const minCount = STRIP_MIN_COUNT[currentSection];
+    const rankedTags = [...counts].sort((a, b) => b[1] - a[1]).slice(0, TOTAL_TAG_LIMIT);
     const frequentTags = document.createDocumentFragment();
     const extraTags = document.createDocumentFragment();
-    for (const [tag, count] of [...counts].sort((a, b) => b[1] - a[1])) {
+    for (const [index, [tag]] of rankedTags.entries()) {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'style-tag-btn';
       button.dataset.styleTag = tag;
       button.textContent = tag;
       button.addEventListener('click', () => setTag(tag));
-      const target = count >= minCount ? frequentTags : extraTags;
+      const target = index < VISIBLE_TAG_LIMIT ? frequentTags : extraTags;
       target.append(button);
     }
     tagStrip.replaceChildren(frequentTags, moreTagButton, clearTagButton);
