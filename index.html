@@ -1458,7 +1458,7 @@ body {
   <nav class="top-tabs" role="tablist">
     <button class="top-tab active" data-pane="built"   role="tab">work</button>
     <button class="top-tab"        data-pane="career"  role="tab">experience</button>
-    <button class="top-tab"        data-pane="studio"  role="tab">side projects</button>
+    <button class="top-tab"        data-pane="studio"  role="tab">personal project</button>
     <button class="top-tab"        data-pane="architecture" role="tab">architecture</button>
     <button class="top-tab"        data-pane="console" role="tab">terminal</button>
     <div class="tab-indicator"></div>
@@ -1652,7 +1652,7 @@ body {
         <div class="intro">
           <p class="intro-lead">Hi there, I'm Anna! I work at the intersection of data engineering, analytics, and automation, building scalable data systems that turn complex data into reliable, actionable insights.</p>
           <p class="intro-sub">My work focuses on developing end-to-end pipelines, improving data quality, and automating reporting workflows. I'm now moving toward AI engineering, building the data pipelines, retrieval, and evaluation that LLM applications depend on.</p>
-          <p class="intro-sub">Feel free to look around: my <a href="#" class="intro-link" data-go="career">experience</a>, the <a href="#" class="intro-link" data-go="studio">side projects</a> I make for fun, the <a href="#" class="intro-link" data-go="architecture">architecture</a> behind my work, and a <a href="#" class="intro-link" data-go="console">terminal</a> where you can query this site in SQL, Python, Java, or C.</p>
+          <p class="intro-sub">Feel free to look around: my <a href="#" class="intro-link" data-go="career">experience</a>, the <a href="#" class="intro-link" data-go="studio">personal projects</a> I make for fun, the <a href="#" class="intro-link" data-go="architecture">architecture</a> behind my work, and a <a href="#" class="intro-link" data-go="console">terminal</a> where you can query this site in SQL, Python, Java, or C.</p>
         </div>
         <div class="work-section-hd hd-featured">featured projects</div>
         <div class="proj-grid">
@@ -4311,7 +4311,7 @@ document.querySelectorAll('#pane-career .exp-tags').forEach(function(box) {
   render();
 })();
 
-/* ── Side projects footer: month the page was last published, from the server's Last-Modified.
+/* ── Personal projects footer: month the page was last published, from the server's Last-Modified.
    Without that header browsers report the current time, so a date within a minute of now is skipped. ── */
 (function() {
   var el = document.getElementById('ft-updated');
@@ -4724,7 +4724,7 @@ document.addEventListener('click', function(e) {
     return '<div class="pet-nav">' +
       '<button class="pet-nav-btn" onclick="petNav(\'built\')">Work</button>' +
       '<button class="pet-nav-btn" onclick="petNav(\'career\')">Experience</button>' +
-      '<button class="pet-nav-btn" onclick="petNav(\'studio\')">Side projects</button>' +
+      '<button class="pet-nav-btn" onclick="petNav(\'studio\')">Personal Project</button>' +
       questBtn() +
       '</div>';
   }
