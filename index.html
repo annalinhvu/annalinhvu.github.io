@@ -1512,13 +1512,13 @@ body {
 
     <div class="panel-body panel-more">
       <div class="panel-skill-grp">SOFTWARE &amp; BACKEND ENGINEERING</div>
-      <div class="panel-skill-line">Python · Java · REST APIs · Backend development · System design · Object-oriented programming · Git</div>
+      <div class="panel-skill-line">Python · Java · REST APIs · Backend development · System design · Object-oriented programming · Input validation · Recovery testing · Git</div>
       <div class="panel-skill-grp">CLOUD &amp; INFRASTRUCTURE</div>
-      <div class="panel-skill-line">Serverless applications · Lambda · AWS S3 · ECR · EC2 · EMR · Amplify · Docker · CI/CD · GitHub Actions</div>
+      <div class="panel-skill-line">Serverless applications · Lambda · AWS S3 · ECR · EC2 · EMR · Amplify · Docker · CI/CD · GitHub Actions · Deployment verification · Observability</div>
       <div class="panel-skill-grp">ARTIFICIAL INTELLIGENCE</div>
-      <div class="panel-skill-line">LLM application development · Anthropic API · Context engineering · AI automation</div>
+      <div class="panel-skill-line">LLM application development · Anthropic API · Context engineering · Structured responses · Response validation · Model evaluation · AI workflow automation</div>
       <div class="panel-skill-grp">DATA ENGINEERING</div>
-      <div class="panel-skill-line">SQL · Snowflake · BigQuery · Data architecture · Data warehousing · ETL/ELT · Data modeling · Matillion · dbt · Apps Script</div>
+      <div class="panel-skill-line">SQL · Snowflake · BigQuery · Data architecture · Data warehousing · ETL/ELT · Data modeling · Data quality · Matillion · dbt · Apps Script</div>
       <div class="panel-skill-grp">WEB &amp; SYSTEMS LANGUAGES</div>
       <div class="panel-skill-line">HTML · CSS · JavaScript · C</div>
       <div class="panel-skill-grp">DEVELOPER TOOLS</div>
@@ -1651,7 +1651,7 @@ body {
       <div class="work-wrap">
         <div class="intro">
           <p class="intro-lead">Hi there, I’m Anna! I’m a Principal Data Engineer who builds backend applications, production data systems, and internal AI tools.</p>
-          <p class="intro-sub">I design and deploy serverless Python applications, integrate APIs, and build the monitoring that helps teams catch production issues early. I also build tools that let teammates find technical answers and handle routine requests on their own.</p>
+          <p class="intro-sub">I design and deploy serverless Python applications, integrate APIs, and build monitoring that helps teams catch production issues early. I’ve also piloted a chat assistant for technical questions and built scheduled workflows that turn discussions into follow-up reports.</p>
           <p class="intro-sub">Feel free to look around: my <a href="#" class="intro-link" data-go="career">experience</a>, the <a href="#" class="intro-link" data-go="studio">personal projects</a> I make for fun, the <a href="#" class="intro-link" data-go="architecture">architecture</a> behind my work, and a <a href="#" class="intro-link" data-go="console">terminal</a> where you can query this site in SQL, Python, Java, or C.</p>
         </div>
         <div class="work-section-hd hd-featured">featured projects</div>
@@ -1669,7 +1669,7 @@ body {
             <div class="proj-ctx">2026</div>
             <div class="proj-tags"><span class="proj-tag">AWS Amplify</span><span class="proj-tag">Lambda</span><span class="proj-tag">Docker</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Python</span><span class="proj-tag">S3</span></div>
             <div class="proj-sum">Client Services relied on engineering for every raw data pull. This tool lets them select the data they need and receive the file directly. It is built on Amplify, a Python Lambda, and Snowflake.<span class="proj-more">full write-up →</span></div>
-            <div class="proj-desc">Client Services relied on engineering for every raw data pull. This tool lets them select the data they need and receive the file directly. An Amplify front end calls a Dockerized Python Lambda that runs parameterized Snowflake queries. CSV, Excel, and JSON exports are staged in S3 and delivered to Google Drive, and every request is written to an audit log in Snowflake.</div>
+            <div class="proj-desc">Client Services relied on engineering for every raw data pull. This tool lets them select the data they need and receive the file directly. The authenticated Amplify site calls a Dockerized Python Lambda that runs parameterized Snowflake queries. CSV, Excel, and JSON exports are staged in S3 and delivered to Google Drive, and every request is written to an audit log in Snowflake. After migrating a data source, I checked the deployed application and validated the exported files.</div>
             <div class="proj-metrics"><div><div class="pm-v">3</div><div class="pm-u">export formats</div></div><div><div class="pm-v">S3 + Drive</div><div class="pm-u">delivery</div></div><div><div class="pm-v">Zero-code</div><div class="pm-u">for end users</div></div></div>
           </div>
           <div class="proj-card" data-demo="slack">
@@ -1677,7 +1677,7 @@ body {
             <div class="proj-ctx">2022–Present</div>
             <div class="proj-tags"><span class="proj-tag">SQL</span><span class="proj-tag">Python</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Matillion</span><span class="proj-tag">Slack API</span></div>
             <div class="proj-sum">Data issues tended to surface only after someone noticed a broken dashboard. These alerting pipelines now catch them first, monitoring file arrivals, KPI anomalies, and ad naming, and route each issue to the responsible team in Slack.<span class="proj-more">full write-up →</span></div>
-            <div class="proj-desc">Data issues tended to surface only after someone noticed a broken dashboard. These production alerting pipelines catch them first and route each issue to the responsible team in Slack. They monitor SFTP file arrivals, KPI anomalies across platforms and geographies, and changes to reporting documentation. Taxonomy and match-table checks flag incorrect ad naming to the Media team before it reaches reporting.</div>
+            <div class="proj-desc">Data issues tended to surface only after someone noticed a broken dashboard. These production alerting pipelines catch them first and route each issue to the responsible team in Slack. They monitor SFTP file arrivals, KPI anomalies across platforms and geographies, and changes to reporting documentation. Taxonomy and match-table checks flag incorrect ad naming to the Media team before it reaches reporting. I also built and deployed a separate statistical monitor that runs on a schedule, compares results with historical baselines, and saves run state. It groups notifications for review and can retry delivery without rerunning the checks. I verified recovery by replaying a run.</div>
             <div class="proj-metrics"><div><div class="pm-v">40%</div><div class="pm-u">faster resolution</div></div><div><div class="pm-v">4+</div><div class="pm-u">alert types</div></div><div><div class="pm-v">Multi-team</div><div class="pm-u">routing</div></div></div>
           </div>
         </div>
@@ -1711,8 +1711,13 @@ body {
         <div class="proj-grid compact">
           <div class="proj-card">
             <div class="proj-title">LLM-Powered Knowledge Assistant</div>
-            <div class="proj-tags"><span class="proj-tag">Anthropic API</span><span class="proj-tag">Slack API</span></div>
-            <div class="proj-desc">I integrated the Anthropic API into a Slack app and used a structured knowledge registry to supply context for support questions. Scheduled workflows synchronize knowledge across Slack, Asana, and Google Drive so the assistant can draw on information maintained in those tools.</div>
+            <div class="proj-tags"><span class="proj-tag">Anthropic API</span><span class="proj-tag">Python</span><span class="proj-tag">Context engineering</span></div>
+            <div class="proj-desc">I built a Python chat assistant with the Anthropic API for a controlled pilot. It selects curated context for the requester, validates structured responses, and cites permitted sources. It can fall back to rules or ask for human review. I tested checkpoint recovery and replay for scheduled knowledge intake. In evaluation, the model showed no consistent advantage over a rules-based baseline.</div>
+          </div>
+          <div class="proj-card">
+            <div class="proj-title">Technical Discussion Tracker</div>
+            <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">AI workflow automation</span></div>
+            <div class="proj-desc">I built a scheduled workflow that turns technical discussions into a filterable follow-up report with source references. It tracks progress across runs, reconciles late replies, and keeps reported fixes separate from verified resolutions. It also checks the published report and skips republication when the content stays the same.</div>
           </div>
         </div>
 
@@ -1820,10 +1825,10 @@ body {
           <div class="exp-tags"><span class="exp-tag">AWS Amplify</span><span class="exp-tag">Lambda</span><span class="exp-tag">Docker</span><span class="exp-tag">Snowflake</span><span class="exp-tag">BigQuery</span><span class="exp-tag">Python</span><span class="exp-tag">SQL</span><span class="exp-tag">Matillion</span><span class="exp-tag">S3</span><span class="exp-tag">Looker Enterprise</span><span class="exp-tag">Data Studio</span><span class="exp-tag">Claude Code</span><span class="exp-tag">Codex</span></div>
           <ul class="exp-bullets">
             <li>Owned production data infrastructure supporting $2B+ in annual marketing spend, translating business requirements into scalable data pipelines, warehouse models, and reporting solutions.</li>
-            <li>Built and deployed a serverless data export application and an LLM-powered Slack assistant, giving teams self-service access to datasets and technical support information.</li>
+            <li>Built and deployed a serverless data export application and ran a controlled pilot of a chat-based knowledge assistant.</li>
             <li>Developed automated Slack alerting bots to proactively flag KPI anomalies, data changes, and taxonomy issues, helping teams identify and resolve problems before they impact reporting.</li>
             <li>Architected end-to-end data pipelines and API integrations across 50+ platforms for enterprise clients, including OpenAI, standardizing ingestion into Snowflake and BigQuery, transformation, QA, and reporting.</li>
-            <li>Introduced AI-assisted engineering workflows using Claude Code and Codex, incorporating reusable skills, plugins, and agent harnesses to streamline SQL/Python development, QA, and technical documentation.</li>
+            <li>Introduced AI-assisted engineering workflows with Claude Code, Codex, and reusable skills, plugins, and agent harnesses. Used these tools for implementation, debugging, and documentation, with separate regression comparisons and post-deployment checks of user-facing outputs.</li>
             <li>Led cross-functional technical projects across engineering, client strategy, and activation teams, driving requirements, delivery planning, documentation, and operational standards.</li>
             <li>Mentored junior engineers in data modeling, pipeline debugging, documentation, and engineering best practices.</li>
           </ul>
