@@ -1656,39 +1656,6 @@ body {
         </div>
         <div class="work-section-hd hd-featured">featured projects</div>
         <div class="proj-grid">
-          <div class="proj-card" data-demo="rawdata">
-            <div class="proj-title">Cloud-Native Data Request Platform</div>
-            <div class="proj-ctx">2026</div>
-            <div class="proj-tags"><span class="proj-tag">AWS Amplify</span><span class="proj-tag">Lambda</span><span class="proj-tag">Docker</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Python</span><span class="proj-tag">S3</span></div>
-            <div class="proj-sum">I built and deployed a self-service app so Client Services could export the data they needed without waiting for engineering.<span class="proj-more">project overview →</span></div>
-            <div class="proj-desc">I built the request workflow from the Amplify form to a Dockerized Python backend on AWS Lambda. The backend uses metadata to process and validate requests, then generates parameterized Snowflake queries from the user’s selections. It stages CSV, Excel, or JSON exports in S3 for delivery to Google Drive and records each request in a Snowflake audit log.</div>
-            <div class="proj-metrics"><div><div class="pm-v">3</div><div class="pm-u">export formats</div></div><div><div class="pm-v">S3 + Drive</div><div class="pm-u">delivery</div></div><div><div class="pm-v">Zero-code</div><div class="pm-u">for end users</div></div></div>
-          </div>
-          <div class="proj-card">
-            <div class="proj-title">LLM-Powered Knowledge Assistant</div>
-            <div class="proj-tags"><span class="proj-tag">Anthropic API</span><span class="proj-tag">Slack API</span></div>
-            <div class="proj-sum">I built a Slack assistant that helps teammates find answers to technical support questions.<span class="proj-more">project overview →</span></div>
-            <div class="proj-desc">I integrated the Anthropic API into a Slack app and used a structured knowledge registry to supply context for support questions. Scheduled workflows synchronize knowledge across Slack, Asana, and Google Drive so the assistant can draw on information maintained in those tools.</div>
-          </div>
-          <div class="proj-card" data-demo="slack">
-            <div class="proj-title">Production Observability and Alerting</div>
-            <div class="proj-ctx">2022–Present</div>
-            <div class="proj-tags"><span class="proj-tag">SQL</span><span class="proj-tag">Python</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Matillion</span><span class="proj-tag">Slack API</span></div>
-            <div class="proj-sum">I built automated checks that surface missing files, KPI anomalies, and taxonomy issues before they affect reporting.<span class="proj-more">project overview →</span></div>
-            <div class="proj-desc">I used Python and SQL to monitor SFTP arrivals, detect KPI anomalies, and check reporting data and campaign naming. The Slack API routes alerts to the teams responsible for investigating and fixing the issue.</div>
-            <div class="proj-metrics"><div><div class="pm-v">40%</div><div class="pm-u">faster resolution</div></div><div><div class="pm-v">4+</div><div class="pm-u">alert types</div></div><div><div class="pm-v">Multi-team</div><div class="pm-u">routing</div></div></div>
-          </div>
-        </div>
-
-        <div class="work-section-hd">data engineering</div>
-        <div class="proj-grid">
-          <div class="proj-card" data-demo="api">
-            <div class="proj-title">API Integration Engineering</div>
-            <div class="proj-ctx">2022–2023</div>
-            <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Pandas</span><span class="proj-tag">REST APIs</span><span class="proj-tag">Snowflake</span></div>
-            <div class="proj-desc">I built reusable Python connectors for six or more marketing platforms, including Google Ads, CM360, Meta, and DV360. The connectors handle OAuth, pagination, and rate limits before loading data into Snowflake. Reusing those components cut onboarding time for new sources from days to hours.</div>
-            <div class="proj-metrics"><div><div class="pm-v">6+</div><div class="pm-u">platforms</div></div><div><div class="pm-v">days → hrs</div><div class="pm-u">onboarding</div></div></div>
-          </div>
           <div class="proj-card" data-demo="pipeline">
             <div class="proj-title">Data Pipelines & Client Dashboard Suite</div>
             <div class="proj-ctx">2022–Present</div>
@@ -1697,6 +1664,26 @@ body {
             <div class="proj-desc">A major enterprise marketing client needed a single, reliable view of performance across every platform. I own the infrastructure end to end, ingesting 50+ sources into Snowflake and modeling them once. That model powers the Tableau and Looker dashboards, automated reports, and ad-hoc data pulls for 100+ clients.</div>
             <div class="proj-metrics"><div><div class="pm-v">50+</div><div class="pm-u">sources</div></div><div><div class="pm-v">100+</div><div class="pm-u">clients</div></div><div><div class="pm-v">$2B+</div><div class="pm-u">ad spend</div></div></div>
           </div>
+          <div class="proj-card" data-demo="rawdata">
+            <div class="proj-title">Raw Data Request Builder</div>
+            <div class="proj-ctx">2026</div>
+            <div class="proj-tags"><span class="proj-tag">AWS Amplify</span><span class="proj-tag">Lambda</span><span class="proj-tag">Docker</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Python</span><span class="proj-tag">S3</span></div>
+            <div class="proj-sum">Client Services relied on engineering for every raw data pull. This tool lets them select the data they need and receive the file directly. It is built on Amplify, a Python Lambda, and Snowflake.<span class="proj-more">full write-up →</span></div>
+            <div class="proj-desc">Client Services relied on engineering for every raw data pull. This tool lets them select the data they need and receive the file directly. An Amplify front end calls a Dockerized Python Lambda that runs parameterized Snowflake queries. CSV, Excel, and JSON exports are staged in S3 and delivered to Google Drive, and every request is written to an audit log in Snowflake.</div>
+            <div class="proj-metrics"><div><div class="pm-v">3</div><div class="pm-u">export formats</div></div><div><div class="pm-v">S3 + Drive</div><div class="pm-u">delivery</div></div><div><div class="pm-v">Zero-code</div><div class="pm-u">for end users</div></div></div>
+          </div>
+          <div class="proj-card" data-demo="slack">
+            <div class="proj-title">Automated Slack Alerting Suite</div>
+            <div class="proj-ctx">2022–Present</div>
+            <div class="proj-tags"><span class="proj-tag">SQL</span><span class="proj-tag">Python</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Matillion</span><span class="proj-tag">Slack API</span></div>
+            <div class="proj-sum">Data issues tended to surface only after someone noticed a broken dashboard. These alerting pipelines now catch them first, monitoring file arrivals, KPI anomalies, and ad naming, and route each issue to the responsible team in Slack.<span class="proj-more">full write-up →</span></div>
+            <div class="proj-desc">Data issues tended to surface only after someone noticed a broken dashboard. These production alerting pipelines catch them first and route each issue to the responsible team in Slack. They monitor SFTP file arrivals, KPI anomalies across platforms and geographies, and changes to reporting documentation. Taxonomy and match-table checks flag incorrect ad naming to the Media team before it reaches reporting.</div>
+            <div class="proj-metrics"><div><div class="pm-v">40%</div><div class="pm-u">faster resolution</div></div><div><div class="pm-v">4+</div><div class="pm-u">alert types</div></div><div><div class="pm-v">Multi-team</div><div class="pm-u">routing</div></div></div>
+          </div>
+        </div>
+
+        <div class="work-section-hd">data engineering</div>
+        <div class="proj-grid">
           <div class="proj-card" data-demo="snowflake">
             <div class="proj-title">Snowflake Warehouse Optimization</div>
             <div class="proj-ctx">2023–2024</div>
@@ -1710,6 +1697,22 @@ body {
             <div class="proj-tags"><span class="proj-tag">Apps Script</span><span class="proj-tag">Matillion</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Google Sheets</span><span class="proj-tag">SQL</span></div>
             <div class="proj-desc">Teams worked in Google Sheets but had to request Snowflake data manually. I built self-serve reporting directly in Sheets, where selecting dimensions and metrics triggers Apps Script and Matillion pipelines that generate Snowflake views and write the results back to the sheet. Turnaround time fell by 80%.</div>
             <div class="proj-metrics"><div><div class="pm-v">80%</div><div class="pm-u">less manual work</div></div><div><div class="pm-v">80%</div><div class="pm-u">faster turnaround</div></div></div>
+          </div>
+          <div class="proj-card" data-demo="api">
+            <div class="proj-title">Custom API Ingestion & Data Processing</div>
+            <div class="proj-ctx">2022–2023</div>
+            <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Pandas</span><span class="proj-tag">REST APIs</span><span class="proj-tag">Snowflake</span></div>
+            <div class="proj-desc">Each new marketing platform previously required a connector built from scratch. I developed modular Python connectors for 6+ platforms, including Google Ads, CM360, Meta, and DV360, that handle OAuth, pagination, and rate limits and load data into Snowflake. Onboarding a new source now takes hours rather than days.</div>
+            <div class="proj-metrics"><div><div class="pm-v">6+</div><div class="pm-u">platforms</div></div><div><div class="pm-v">days → hrs</div><div class="pm-u">onboarding</div></div></div>
+          </div>
+        </div>
+
+        <div class="work-section-hd">applied AI</div>
+        <div class="proj-grid compact">
+          <div class="proj-card">
+            <div class="proj-title">LLM-Powered Knowledge Assistant</div>
+            <div class="proj-tags"><span class="proj-tag">Anthropic API</span><span class="proj-tag">Slack API</span></div>
+            <div class="proj-desc">I integrated the Anthropic API into a Slack app and used a structured knowledge registry to supply context for support questions. Scheduled workflows synchronize knowledge across Slack, Asana, and Google Drive so the assistant can draw on information maintained in those tools.</div>
           </div>
         </div>
 
@@ -2151,7 +2154,7 @@ function toggleTheme() {
       + '</div>',
 
     rawdata: '<div class="demo-wrap">'
-      + '<div class="demo-topbar"><span style="color:var(--t2);font-size:11px">Data Request Platform</span><span class="demo-env-label">amplify · lambda · snowflake</span></div>'
+      + '<div class="demo-topbar"><span style="color:var(--t2);font-size:11px">Raw Data Request Builder</span><span class="demo-env-label">amplify · lambda · snowflake</span></div>'
       + '<div class="demo-form">'
       + '<div class="demo-field"><div class="demo-field-label">Dataset</div><div class="demo-select"><span>Paid Social · Meta</span><span style="color:var(--t4)">&#9662;</span></div></div>'
       + '<div class="demo-field"><div class="demo-field-label">Date Range</div><div class="demo-select"><span>Last 30 days</span><span style="color:var(--t4)">&#9662;</span></div></div>'
