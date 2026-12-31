@@ -1651,7 +1651,6 @@ body {
       <div class="work-wrap">
         <div class="intro">
           <p class="intro-lead">Hi there, I’m Anna! I’m a Principal Data Engineer who builds backend applications, production data systems, and internal AI tools.</p>
-          <p class="intro-sub">I design and deploy serverless Python applications, integrate APIs, and build monitoring that helps teams catch production issues early. I’ve also piloted a chat assistant for technical questions and built scheduled workflows that turn discussions into follow-up reports.</p>
           <p class="intro-sub">Feel free to look around: my <a href="#" class="intro-link" data-go="career">experience</a>, the <a href="#" class="intro-link" data-go="studio">personal projects</a> I make for fun, the <a href="#" class="intro-link" data-go="architecture">architecture</a> behind my work, and a <a href="#" class="intro-link" data-go="console">terminal</a> where you can query this site in SQL, Python, Java, or C.</p>
         </div>
         <div class="work-section-hd hd-featured">featured projects</div>
@@ -1660,7 +1659,7 @@ body {
             <div class="proj-title">Data Pipelines & Client Dashboard Suite</div>
             <div class="proj-ctx">2022–Present</div>
             <div class="proj-tags"><span class="proj-tag">Snowflake</span><span class="proj-tag">Python</span><span class="proj-tag">Matillion</span><span class="proj-tag">Looker</span><span class="proj-tag">Tableau</span></div>
-            <div class="proj-sum">I own the end-to-end data infrastructure behind a major enterprise marketing client's performance reporting. More than 50 sources are ingested into Snowflake and modeled once, serving dashboards, reports, and data pulls for 100+ clients.<span class="proj-more">full write-up →</span></div>
+            <div class="proj-sum">I own the Snowflake pipelines and shared reporting model that power dashboards, automated reports, and ad hoc data pulls.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">A major enterprise marketing client needed a single, reliable view of performance across every platform. I own the infrastructure end to end, ingesting 50+ sources into Snowflake and modeling them once. That model powers the Tableau and Looker dashboards, automated reports, and ad-hoc data pulls for 100+ clients.</div>
             <div class="proj-metrics"><div><div class="pm-v">50+</div><div class="pm-u">sources</div></div><div><div class="pm-v">100+</div><div class="pm-u">clients</div></div><div><div class="pm-v">$2B+</div><div class="pm-u">ad spend</div></div></div>
           </div>
@@ -1668,7 +1667,7 @@ body {
             <div class="proj-title">Cloud-Native Data Request Platform</div>
             <div class="proj-ctx">2026</div>
             <div class="proj-tags"><span class="proj-tag">AWS Amplify</span><span class="proj-tag">Lambda</span><span class="proj-tag">Docker</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Python</span><span class="proj-tag">S3</span></div>
-            <div class="proj-sum">Client Services relied on engineering for every raw data pull. This tool lets them select the data they need and receive the file directly. It is built on Amplify, a Python Lambda, and Snowflake.<span class="proj-more">full write-up →</span></div>
+            <div class="proj-sum">I built a self-service app that lets Client Services choose a dataset and export it directly.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">Client Services relied on engineering for every raw data pull. This tool lets them select the data they need and receive the file directly. The authenticated Amplify site calls a Dockerized Python Lambda that runs parameterized Snowflake queries. CSV, Excel, and JSON exports are staged in S3 and delivered to Google Drive, and every request is written to an audit log in Snowflake. After migrating a data source, I checked the deployed application and validated the exported files.</div>
             <div class="proj-metrics"><div><div class="pm-v">3</div><div class="pm-u">export formats</div></div><div><div class="pm-v">S3 + Drive</div><div class="pm-u">delivery</div></div><div><div class="pm-v">Zero-code</div><div class="pm-u">for end users</div></div></div>
           </div>
@@ -1676,7 +1675,7 @@ body {
             <div class="proj-title">Production Observability and Alerting</div>
             <div class="proj-ctx">2022–Present</div>
             <div class="proj-tags"><span class="proj-tag">SQL</span><span class="proj-tag">Python</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Matillion</span><span class="proj-tag">Slack API</span></div>
-            <div class="proj-sum">Data issues tended to surface only after someone noticed a broken dashboard. These alerting pipelines now catch them first, monitoring file arrivals, KPI anomalies, and ad naming, and route each issue to the responsible team in Slack.<span class="proj-more">full write-up →</span></div>
+            <div class="proj-sum">I built checks for missing files, KPI anomalies, and campaign naming issues. Alerts go to the responsible teams in Slack.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">Data issues tended to surface only after someone noticed a broken dashboard. These production alerting pipelines catch them first and route each issue to the responsible team in Slack. They monitor SFTP file arrivals, KPI anomalies across platforms and geographies, and changes to reporting documentation. Taxonomy and match-table checks flag incorrect ad naming to the Media team before it reaches reporting. I also built and deployed a separate statistical monitor that runs on a schedule, compares results with historical baselines, and saves run state. It groups notifications for review and can retry delivery without rerunning the checks. I verified recovery by replaying a run.</div>
             <div class="proj-metrics"><div><div class="pm-v">40%</div><div class="pm-u">faster resolution</div></div><div><div class="pm-v">4+</div><div class="pm-u">alert types</div></div><div><div class="pm-v">Multi-team</div><div class="pm-u">routing</div></div></div>
           </div>
@@ -1688,7 +1687,7 @@ body {
             <div class="proj-title">Snowflake Warehouse Optimization</div>
             <div class="proj-ctx">2023–2024</div>
             <div class="proj-tags"><span class="proj-tag">Snowflake</span><span class="proj-tag">SQL</span></div>
-            <div class="proj-desc">After years of ungoverned growth, the warehouse was full of duplicate views, inconsistent naming, and objects with no clear owner. I audited 1,000+ tables and views, consolidated redundant logic, standardized naming conventions, and removed unused objects, reducing compute costs by 30%.</div>
+            <div class="proj-desc">I audited 1,000+ Snowflake tables and views, consolidated duplicate logic, standardized naming, and removed unused objects. That reduced compute costs by 30%.</div>
             <div class="proj-metrics"><div><div class="pm-v">30%</div><div class="pm-u">cost reduction</div></div><div><div class="pm-v">1,000+</div><div class="pm-u">tables audited</div></div></div>
           </div>
           <div class="proj-card" data-demo="sheets">
