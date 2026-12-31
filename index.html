@@ -1057,7 +1057,7 @@ body {
   padding:3px 10px;border:1px solid var(--tag-bd);border-radius:7px;color:var(--tag-col);
 }
 .proj-desc{font-size:13px;color:var(--t2);line-height:1.75;margin-bottom:14px;}
-/* featured cards: a short summary on the card, the full description opens in the modal */
+/* Cards show a short preview; the modal reads the full description. */
 .proj-card:has(.proj-sum) > .proj-desc{display:none;}
 .proj-sum{font-family:'Source Serif 4',Georgia,serif;font-size:14px;color:var(--t2);line-height:1.7;margin-bottom:14px;}
 .proj-more{display:block;margin-top:8px;font-family:'Geist Mono',monospace;font-size:11px;color:var(--amber);}
@@ -1302,8 +1302,8 @@ body {
 .proj-grid.compact .proj-card:hover{background:rgba(128,128,128,.06);box-shadow:none;}
 .proj-grid.compact .proj-title{grid-column:1;grid-row:1;font-size:14.5px;margin:0;}
 .proj-grid.compact .proj-ctx{grid-column:2;grid-row:1;margin:0;text-align:right;white-space:nowrap;}
-.proj-grid.compact .proj-ctx::after{content:'  →';color:var(--t4);}
-.proj-grid.compact .proj-desc{grid-column:1 / -1;grid-row:2;font-family:'Geist',sans-serif;font-size:13px;line-height:1.6;color:var(--t3);margin:0;max-width:900px;}
+.proj-grid.compact .proj-desc,.proj-grid.compact .proj-sum{grid-column:1 / -1;grid-row:2;font-family:'Geist',sans-serif;font-size:13px;line-height:1.6;color:var(--t3);margin:0;max-width:900px;}
+.proj-grid.compact .proj-more{display:inline;margin:0 0 0 8px;white-space:nowrap;}
 .proj-grid.compact .proj-tags,.proj-grid.compact .proj-metrics{display:none;}
 
 .course-block[hidden]{display:none!important;}
@@ -1687,6 +1687,7 @@ body {
             <div class="proj-title">Snowflake Warehouse Optimization</div>
             <div class="proj-ctx">2023–2024</div>
             <div class="proj-tags"><span class="proj-tag">Snowflake</span><span class="proj-tag">SQL</span></div>
+            <div class="proj-sum">I cleaned up duplicate and unused objects in Snowflake to cut compute costs.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">I audited 1,000+ Snowflake tables and views, consolidated duplicate logic, standardized naming, and removed unused objects. That reduced compute costs by 30%.</div>
             <div class="proj-metrics"><div><div class="pm-v">30%</div><div class="pm-u">cost reduction</div></div><div><div class="pm-v">1,000+</div><div class="pm-u">tables audited</div></div></div>
           </div>
@@ -1694,6 +1695,7 @@ body {
             <div class="proj-title">Google Sheets Data Pull Tool</div>
             <div class="proj-ctx">2024</div>
             <div class="proj-tags"><span class="proj-tag">Apps Script</span><span class="proj-tag">Matillion</span><span class="proj-tag">Snowflake</span><span class="proj-tag">Google Sheets</span><span class="proj-tag">SQL</span></div>
+            <div class="proj-sum">I built a way for teams to pull Snowflake data without leaving Google Sheets.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">Teams worked in Google Sheets but had to request Snowflake data manually. I built self-serve reporting directly in Sheets, where selecting dimensions and metrics triggers Apps Script and Matillion pipelines that generate Snowflake views and write the results back to the sheet. Turnaround time fell by 80%.</div>
             <div class="proj-metrics"><div><div class="pm-v">80%</div><div class="pm-u">less manual work</div></div><div><div class="pm-v">80%</div><div class="pm-u">faster turnaround</div></div></div>
           </div>
@@ -1701,6 +1703,7 @@ body {
             <div class="proj-title">Custom API Ingestion & Data Processing</div>
             <div class="proj-ctx">2022–2023</div>
             <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Pandas</span><span class="proj-tag">REST APIs</span><span class="proj-tag">Snowflake</span></div>
+            <div class="proj-sum">I built reusable Python connectors so adding a marketing platform no longer meant starting from scratch.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">Each new marketing platform previously required a connector built from scratch. I developed modular Python connectors for 6+ platforms, including Google Ads, CM360, Meta, and DV360, that handle OAuth, pagination, and rate limits and load data into Snowflake. Onboarding a new source now takes hours rather than days.</div>
             <div class="proj-metrics"><div><div class="pm-v">6+</div><div class="pm-u">platforms</div></div><div><div class="pm-v">days → hrs</div><div class="pm-u">onboarding</div></div></div>
           </div>
@@ -1711,11 +1714,13 @@ body {
           <div class="proj-card">
             <div class="proj-title">LLM-Powered Knowledge Assistant</div>
             <div class="proj-tags"><span class="proj-tag">Anthropic API</span><span class="proj-tag">Python</span><span class="proj-tag">Context engineering</span></div>
+            <div class="proj-sum">Suppose a teammate asks how to refresh a report. This pilot drafts an answer from approved references and cites its sources.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">Suppose a teammate asks, “Where’s the runbook for refreshing a report?” In this controlled pilot, a Python chat assistant uses the Anthropic API to draft a reply from approved references, checks the response, and cites its sources. It can fall back to rules or ask for human review. I tested recovery after interrupted knowledge imports. In my tests, the model didn’t consistently do better than the rules-based baseline.</div>
           </div>
           <div class="proj-card">
             <div class="proj-title">Technical Discussion Tracker</div>
             <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">AI workflow automation</span></div>
+            <div class="proj-sum">The tracker follows technical threads, picks up late replies, and shows which fixes have been verified.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">Imagine someone reports a fix on Monday and a teammate confirms it works on Wednesday. The tracker picks up the later reply, links back to the discussion, and distinguishes the reported fix from the verified resolution. I built it as a scheduled workflow that produces a filterable follow-up report and republishes it only when the content changes.</div>
           </div>
         </div>
@@ -1726,6 +1731,7 @@ body {
             <div class="proj-title">ESOV Media Spend Analysis</div>
             <div class="proj-ctx">2022</div>
             <div class="proj-tags"><span class="proj-tag">R</span><span class="proj-tag">Kantar</span><span class="proj-tag">Pathmatics</span><span class="proj-tag">Google Trends</span></div>
+            <div class="proj-sum">I compared brands’ share of voice and market share to help teams plan their media budgets.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">Brand teams needed evidence to set spend levels in their annual budgets. I built the analysis in R using Kantar, Pathmatics, and Google Trends data, producing ESOV models, CDI/BDI scatter plots, and competitor salience benchmarks that informed annual budget strategy.</div>
             <div class="proj-metrics"><div><div class="pm-v">3</div><div class="pm-u">data sources</div></div><div><div class="pm-v">Competitive</div><div class="pm-u">intel framework</div></div></div>
           </div>
@@ -1733,6 +1739,7 @@ body {
             <div class="proj-title">Social Listening & Audience Insights</div>
             <div class="proj-ctx">2022</div>
             <div class="proj-tags"><span class="proj-tag">Brandwatch</span><span class="proj-tag">Python</span><span class="proj-tag">Jupyter</span></div>
+            <div class="proj-sum">I built Brandwatch dashboards and used Python to turn social listening data into charts for pitches.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">New business pitches needed audience insights on short timelines. I built Brandwatch social listening dashboards across client brands, along with Python scripts that pulled the data, generated charts, and drafted narratives for 10+ pitch decks.</div>
             <div class="proj-metrics"><div><div class="pm-v">10+</div><div class="pm-u">insights decks</div></div></div>
           </div>
@@ -1740,6 +1747,7 @@ body {
             <div class="proj-title">Media Campaign Trafficking</div>
             <div class="proj-ctx">2021–2022</div>
             <div class="proj-tags"><span class="proj-tag">Prisma/MediaOcean</span><span class="proj-tag">Campaign Manager 360</span><span class="proj-tag">Google Ads</span></div>
+            <div class="proj-sum">I set up campaigns, checked tracking tags, and monitored budgets across digital, print, and out-of-home media.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">I started my career in campaign operations, working across 20+ media vendors in digital, out-of-home, and print. I handled insertion order setup, budget pacing, pixel trafficking, tag QA, and post-campaign analysis.</div>
             <div class="proj-metrics"><div><div class="pm-v">20+</div><div class="pm-u">vendors</div></div><div><div class="pm-v">Multi-channel</div><div class="pm-u">digital · OOH · print</div></div></div>
           </div>
@@ -1751,6 +1759,7 @@ body {
             <div class="proj-title">LC4 Systems: OS, Assembler &amp; Disassembler</div>
             <div class="proj-ctx">2026</div>
             <div class="proj-tags"><span class="proj-tag">C</span><span class="proj-tag">Assembly</span><span class="proj-tag">OS</span><span class="proj-tag">ISA</span><span class="proj-tag">Binary I/O</span><span class="proj-tag">Linked Lists</span><span class="proj-tag">Valgrind</span><span class="proj-tag">GDB</span></div>
+            <div class="proj-sum">I worked on LC4 operating system routines and wrote a C disassembler for its object files.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">I worked on the LC4 OS trap handlers for input, output, timers, and the 128 by 124 pixel display, and extended TRAP_DRAW_RECT for extra credit so rectangles wrap past the right edge. In C, the assembler encodes instructions into a big-endian .obj file, and the disassembler, which I wrote on my own, reads it back into a linked list of memory and passes all 14 Valgrind checks.</div>
             <div class="proj-metrics"><div><div class="pm-v">7</div><div class="pm-u">instructions</div></div><div><div class="pm-v">14/14</div><div class="pm-u">valgrind checks</div></div></div>
           </div>
@@ -1758,6 +1767,7 @@ body {
             <div class="proj-title">COVID & Property Analytics Platform</div>
             <div class="proj-ctx">2025</div>
             <div class="proj-tags"><span class="proj-tag">Java</span><span class="proj-tag">CSV/JSON</span><span class="proj-tag">MVC</span><span class="proj-tag">Memoization</span><span class="proj-tag">JUnit</span></div>
+            <div class="proj-sum">A Java application that brings together vaccination, population, and property data by Philadelphia ZIP code.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">A data processing platform that combines Philadelphia COVID vaccination records, population by ZIP code, and property assessments. It follows an MVC architecture with custom readers, a Singleton logger for audit trails, and memoized processors that cache expensive computations.</div>
             <div class="proj-metrics"><div><div class="pm-v">3</div><div class="pm-u">data sources</div></div><div><div class="pm-v">8</div><div class="pm-u">test suites</div></div></div>
           </div>
@@ -1765,6 +1775,7 @@ body {
             <div class="proj-title">Flu Tweet Geolocation Analyzer</div>
             <div class="proj-ctx">2025</div>
             <div class="proj-tags"><span class="proj-tag">Java</span><span class="proj-tag">Regex</span><span class="proj-tag">Geolocation</span><span class="proj-tag">Singleton</span><span class="proj-tag">Factory</span></div>
+            <div class="proj-sum">A Java tool that finds flu mentions in geotagged tweets and maps them to the nearest U.S. state.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">A tool that analyzes geotagged tweets for flu-related content, using regex matching that handles edge cases such as "fluent" versus "#flu". Each match is mapped to the nearest U.S. state by Cartesian distance, and a polymorphic Reader interface supports both JSON and TXT input.</div>
             <div class="proj-metrics"><div><div class="pm-v">51</div><div class="pm-u">states + DC</div></div><div><div class="pm-v">2</div><div class="pm-u">input formats</div></div></div>
           </div>
@@ -1772,6 +1783,7 @@ body {
             <div class="proj-title">Sentiment Analyzer</div>
             <div class="proj-ctx">2025</div>
             <div class="proj-tags"><span class="proj-tag">Java</span><span class="proj-tag">Regex</span><span class="proj-tag">HashMap</span><span class="proj-tag">JUnit</span></div>
+            <div class="proj-sum">A Java model that learns word scores from labeled movie reviews and uses them to score new text.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">A sentiment model in Java, trained on 8,529 movie review sentences labeled from -2 to +2. Each word's score is the average label of the sentences it appears in, and a new sentence gets the average of its words' scores, with words it has never seen counted as neutral. It is a bag-of-words baseline: it learns from data, but it has no sense of word order, so "not bad" still leans negative.</div>
             <div class="proj-metrics"><div><div class="pm-v">8,529</div><div class="pm-u">training sentences</div></div><div><div class="pm-v">16,209</div><div class="pm-u">words scored</div></div></div>
           </div>
@@ -1779,6 +1791,7 @@ body {
             <div class="proj-title">RFC 4180 CSV Parser</div>
             <div class="proj-ctx">2025</div>
             <div class="proj-tags"><span class="proj-tag">Java</span><span class="proj-tag">State Machine</span><span class="proj-tag">Parsing</span></div>
+            <div class="proj-sum">A Java CSV parser that handles quotes and embedded line breaks and points to the exact location of malformed input.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">A CSV reader implemented as a four-state finite state machine that follows RFC 4180. It handles quoted fields with embedded commas and line breaks, doubled quotes as escapes, and both CRLF and LF row endings, and it rejects malformed input with an error that identifies the exact line and column.</div>
             <div class="proj-metrics"><div><div class="pm-v">4</div><div class="pm-u">parser states</div></div><div><div class="pm-v">4</div><div class="pm-u">error types</div></div></div>
           </div>
@@ -1786,6 +1799,7 @@ body {
             <div class="proj-title">Graph Traversal Algorithms</div>
             <div class="proj-ctx">2025</div>
             <div class="proj-tags"><span class="proj-tag">Java</span><span class="proj-tag">Graphs</span><span class="proj-tag">BFS</span></div>
+            <div class="proj-sum">Java graph tools for finding shortest paths, exploring nodes within a set distance, and checking Hamiltonian cycles.<span class="proj-more">full write-up →</span></div>
             <div class="proj-desc">Analysis methods for directed and undirected graphs stored as adjacency sets. They include breadth-first search for the shortest distance between two nodes, retrieval of every node within k hops, and a Hamiltonian cycle checker that reports exactly why a path fails: wrong length, not a cycle, or an unknown node.</div>
             <div class="proj-metrics"><div><div class="pm-v">3</div><div class="pm-u">methods</div></div><div><div class="pm-v">5</div><div class="pm-u">report statuses</div></div></div>
           </div>
