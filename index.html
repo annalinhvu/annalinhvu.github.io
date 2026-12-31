@@ -1712,12 +1712,12 @@ body {
           <div class="proj-card">
             <div class="proj-title">LLM-Powered Knowledge Assistant</div>
             <div class="proj-tags"><span class="proj-tag">Anthropic API</span><span class="proj-tag">Python</span><span class="proj-tag">Context engineering</span></div>
-            <div class="proj-desc">I built a Python chat assistant with the Anthropic API for a controlled pilot. It selects curated context for the requester, validates structured responses, and cites permitted sources. It can fall back to rules or ask for human review. I tested checkpoint recovery and replay for scheduled knowledge intake. In evaluation, the model showed no consistent advantage over a rules-based baseline.</div>
+            <div class="proj-desc">Suppose a teammate asks, “Where’s the runbook for refreshing a report?” In this controlled pilot, a Python chat assistant uses the Anthropic API to draft a reply from approved references, checks the response, and cites its sources. It can fall back to rules or ask for human review. I tested recovery after interrupted knowledge imports. In evaluation, the model showed no consistent advantage over the rules-based baseline.</div>
           </div>
           <div class="proj-card">
             <div class="proj-title">Technical Discussion Tracker</div>
             <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">AI workflow automation</span></div>
-            <div class="proj-desc">I built a scheduled workflow that turns technical discussions into a filterable follow-up report with source references. It tracks progress across runs, reconciles late replies, and keeps reported fixes separate from verified resolutions. It also checks the published report and skips republication when the content stays the same.</div>
+            <div class="proj-desc">Imagine someone reports a fix on Monday and a teammate confirms it works on Wednesday. The tracker picks up the later reply, links back to the discussion, and distinguishes the reported fix from the verified resolution. I built it as a scheduled workflow that produces a filterable follow-up report and republishes it only when the content changes.</div>
           </div>
         </div>
 
@@ -1825,7 +1825,6 @@ body {
           <div class="exp-tags"><span class="exp-tag">AWS Amplify</span><span class="exp-tag">Lambda</span><span class="exp-tag">Docker</span><span class="exp-tag">Snowflake</span><span class="exp-tag">BigQuery</span><span class="exp-tag">Python</span><span class="exp-tag">SQL</span><span class="exp-tag">Matillion</span><span class="exp-tag">S3</span><span class="exp-tag">Looker Enterprise</span><span class="exp-tag">Data Studio</span><span class="exp-tag">Claude Code</span><span class="exp-tag">Codex</span></div>
           <ul class="exp-bullets">
             <li>Owned production data infrastructure supporting $2B+ in annual marketing spend, translating business requirements into scalable data pipelines, warehouse models, and reporting solutions.</li>
-            <li>Built and deployed a serverless data export application and ran a controlled pilot of a chat-based knowledge assistant.</li>
             <li>Developed automated Slack alerting bots to proactively flag KPI anomalies, data changes, and taxonomy issues, helping teams identify and resolve problems before they impact reporting.</li>
             <li>Architected end-to-end data pipelines and API integrations across 50+ platforms for enterprise clients, including OpenAI, standardizing ingestion into Snowflake and BigQuery, transformation, QA, and reporting.</li>
             <li>Introduced AI-assisted engineering workflows with Claude Code, Codex, and reusable skills, plugins, and agent harnesses. Used these tools for implementation, debugging, and documentation, with separate regression comparisons and post-deployment checks of user-facing outputs.</li>
